@@ -77,7 +77,7 @@ Add a tool to `data/seed.py` or a site to `data/web.py`, and its Arabic note to 
 
 Zad is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When a project stops, the weekly check shows it, and the book’s advice on home labs and practice is reviewed against what is left. It adds:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The weekly check shows which projects and sites have stopped, so none of them stays in the book’s advice on home labs and practice. It adds:
 
 - Tools for testing applications and their libraries (chapter 9, Application Security and Open Banking)
 - Detection and forensics tools that are still maintained (chapter 19, Security Operations, Threat Intelligence and Incident Response)
@@ -100,11 +100,11 @@ The [About page](https://siteq8.github.io/Zad/about/) shows where each of these 
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-إذا توقف مشروع ظهر ذلك في الفحص الأسبوعي، فتراجع عليه نصائح المختبر المنزلي والتدرب في فصل المسيرة المهنية.
+يكشف الفحص الأسبوعي ما توقف من المشاريع والمواقع، فلا يبقى شيء منه في نصائح الكتاب عن المختبر المنزلي وأماكن التدرب.
 
 - أدوات فحص التطبيقات ومكتباتها (الفصل 9، أمن التطبيقات والتطوير الآمن)
 - أدوات الكشف والتحقيق التي ما زال أصحابها يطورونها (الفصل 15، الاستجابة للحوادث والتحقيق الرقمي)
-- أدوات المختبر المنزلي بالترتيب الذي تؤخذ به (الفصل 19، المسيرة المهنية في أمن المعلومات)
+- أدوات المختبر المنزلي وبأيها تبدأ (الفصل 19، المسيرة المهنية في أمن المعلومات)
 - أماكن التدرب والمسابقات التي يجرب فيها القارئ الهجوم والدفاع دون مخالفة القانون (الفصل 19، المسيرة المهنية في أمن المعلومات)
 
 في [صفحة عن الأداة](https://siteq8.github.io/Zad/about/ar/) موضع كل إضافة من فصول الكتاب.

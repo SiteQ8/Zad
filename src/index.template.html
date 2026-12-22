@@ -19,6 +19,9 @@
 @font-face{font-family:Alexandria;font-weight:600;font-display:swap;src:url(about/fonts/alexandria-arabic-600.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
 @font-face{font-family:Alexandria;font-weight:400;font-display:swap;src:url(about/fonts/alexandria-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
 @font-face{font-family:Alexandria;font-weight:600;font-display:swap;src:url(about/fonts/alexandria-latin-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+/* A field cuts the letters that hang below its line, so there the same font gets a deeper line. */
+@font-face{font-family:"Alexandria field";font-weight:400;font-display:swap;ascent-override:130%;descent-override:58%;src:url(about/fonts/alexandria-arabic-400.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Alexandria field";font-weight:400;font-display:swap;ascent-override:130%;descent-override:58%;src:url(about/fonts/alexandria-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
 :root{
   --bg:#fcf5e8; --band:#4a2f16; --band-soft:#dcc6a6; --band-line:#6d4b2b;
   --ink:#2e1d0f; --soft:#6a5340; --line:#e4d4b9; --edge:#b69a75;
@@ -29,11 +32,14 @@
 *{box-sizing:border-box}
 html,body{overflow-x:clip}
 html{background:var(--bg);-webkit-text-size-adjust:100%}
-body{margin:0;color:var(--ink);font:400 1rem/1.65 var(--font);font-variant-numeric:tabular-nums}
+body{display:flex;flex-direction:column;min-height:100svh;margin:0;color:var(--ink);font:400 1rem/1.65 var(--font);font-variant-numeric:tabular-nums}
+main{flex:1 0 auto}
 html[lang="ar"] body{line-height:1.85}
 h1,h2,h3,p,ul,ol{margin:0}
+p,.paths span{text-wrap:pretty}
 ul,ol{padding:0;list-style:none}
 button,input{font:inherit;color:inherit}
+input{font-family:"Alexandria field",var(--font)}
 button{cursor:pointer}
 a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.28em}
 :focus-visible{outline:3px solid var(--link);outline-offset:2px}
@@ -104,6 +110,7 @@ h2{font-size:1.375rem;line-height:1.45;font-weight:600}
 .list p{color:var(--soft);font-size:.9375rem}
 .list small{display:flex;flex-wrap:wrap;gap:0 16px;margin-top:4px;font-size:.8125rem;color:var(--soft)}
 .list .stop{color:var(--stop)}
+.list bdi{white-space:nowrap}
 .none{padding:40px 0 80px;color:var(--soft)}
 #out{padding-bottom:64px}
 #out:empty{padding:0}
@@ -172,9 +179,9 @@ const T={
    down:"Its server returned an error at the last check, so it may be back by now.",
    moved:"The old address sends you here, so the link goes straight to the new one."},
   up:{active:"maintained",slow:"quiet",dormant:"dormant",archived:"stopped"},
-  upd:"last change",supersede:"This project has stopped. Use instead:",
+  upd:"last change",supersede:"No longer developed. Use instead:",
   none:"Nothing matches. Try another word, or fewer filters.",
-  f1:"Every repository is looked up on GitHub and every site is opened before this page is published.",
+  f1:"Every repository is looked up on GitHub and every site is opened before this page is published. The last check was on {d}.",
   star:n=>n.toLocaleString("en")+" stars",tools:n=>n+" tools",sites:n=>n+" sites",entries:n=>n},
  ar:{nm:"زاد",tg:"أدوات الأمن ومواقع تعلمه، وروابطها تفحص كل أسبوع",btn:"English",
   ask:"ماذا تريد أن تفعل؟",
@@ -189,9 +196,9 @@ const T={
    down:"رد خادمه بخطأ في آخر فحص، وربما عاد إلى العمل.",
    moved:"العنوان القديم يحيل إلى هنا، ولذلك يأخذك الرابط إلى الجديد مباشرة."},
   up:{active:"مستمر",slow:"هادئ",dormant:"راكد",archived:"متوقف"},
-  upd:"آخر تعديل",supersede:"توقف هذا المشروع، والبديل:",
+  upd:"آخر تعديل",supersede:"توقف تطويره، والبديل:",
   none:"لا نتيجة، فجرب كلمة أخرى أو أزل بعض المرشحات.",
-  f1:"يبحث عن كل مستودع على GitHub ويفتح كل موقع قبل أن تنشر هذه الصفحة.",
+  f1:"يفحص البرنامج كل مستودع على GitHub ويفتح كل موقع قبل أن ينشر هذه الصفحة، وآخر فحص في {d}.",
   star:n=>of(n,"نجوم","نجمة","نجمة"),tools:n=>of(n,"أدوات","أداة","أداة"),sites:n=>of(n,"مواقع","موقعا","موقع"),entries:n=>of(n,"مدخلات","مدخلا","مدخل")}
 };
 
@@ -203,6 +210,9 @@ const term=()=>el("q").value.trim().toLowerCase();
 const view=()=>term()?"search":role==="*"?"home":"path";
 const inPath=x=>role==="*"||x.roles.indexOf(role)>-1;
 const note=x=>esc(L()?x.noteAr:x.note);
+const day=d=>new Date(d+"T12:00").toLocaleDateString(L()?"ar-KW-u-nu-latn":"en-GB",{day:"numeric",month:"long",year:"numeric"}).replace(/ /g,"\u00a0");
+// a site goes by its address, with the page when the page says what it is about
+const place=x=>{const u=x.url.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,"");return u.length<38&&!/\/(en|gui|sites)\b/i.test(u)?u:u.split("/")[0];};
 
 el("lang").addEventListener("click",()=>{
   lang=L()?"en":"ar";
@@ -224,7 +234,7 @@ function paint(){
   document.title=s.nm+" | "+s.tg;
   el("nm").textContent=s.nm;el("tg").textContent=s.tg;
   el("lang").textContent=s.btn;el("lang").lang=L()?"en":"ar";
-  el("f1").textContent=s.f1;
+  el("f1").textContent=s.f1.replace("{d}",day(D.generated));
   el("q").placeholder=s.q;el("q").setAttribute("aria-label",s.q);
   const r=D.roles.find(x=>x.id===role);
   el("head").innerHTML=v==="home"
@@ -244,7 +254,7 @@ function advice(){
   const s=t();
   const picks=(D.essentials[role]||[]).map(e=>e.kind==="repo"?D.tools.find(x=>x.repo===e.id):D.sites.find(x=>x.requested===e.id)).filter(Boolean);
   let h=picks.length?'<section class="sec"><h2>'+s.essT+'</h2><p>'+s.essD+'</p><ol class="first">'+
-    picks.map(x=>'<li><a href="'+x.url+'" target="_blank" rel="noopener"><b dir="ltr">'+esc(x.repo||x.host)+'</b><p>'+note(x)+'</p></a></li>').join("")+'</ol></section>':"";
+    picks.map(x=>'<li><a href="'+x.url+'" target="_blank" rel="noopener"><b dir="ltr">'+esc(x.repo||place(x))+'</b><p>'+note(x)+'</p></a></li>').join("")+'</ol></section>':"";
   if(role==="start")h+='<section class="sec"><h2>'+s.pathT+'</h2><p>'+s.pathD+'</p><ol class="first">'+
     D.paths.map(p=>'<li><div><b>'+(L()?p.ar:p.en)+'</b><p>'+(L()?p.arD:p.enD)+'</p><div class="go">'+
       p.steps.map(n=>'<a href="'+((D.tools.find(x=>x.repo===n)||{}).url||"#")+'" target="_blank" rel="noopener" dir="ltr">'+esc(n)+'</a>').join("")+
@@ -268,7 +278,7 @@ function list(){
     tab(source==="repo","source='repo'",s.srcRepo,tools.length)+
     tab(source==="site","source='site';upkeep='*'",s.srcSite,sites.length)+'</div>';
   if(source!=="site"&&Object.keys(states).length>1)h+='<div class="tabs">'+tab(upkeep==="*","upkeep='*'",s.all,tools.length)+
-    ["active","slow","dormant","archived"].filter(k=>states[k]).map(k=>tab(upkeep===k,"upkeep='"+k+"'",s.up[k],states[k])).join("")+'</div>';
+    ["active","slow","dormant","archived"].filter(k=>states[k]).map(k=>tab(upkeep===k,"upkeep='"+k+"'",s.up[k][0].toUpperCase()+s.up[k].slice(1),states[k])).join("")+'</div>';
   const G={};
   if(source!=="repo"&&upkeep==="*")sites.forEach(x=>(G["s:"+x.kind]=G["s:"+x.kind]||[]).push(x));
   if(source!=="site")tools.filter(x=>upkeep==="*"||x.upkeep===upkeep).forEach(x=>(G["t:"+x.category]=G["t:"+x.category]||[]).push(x));
@@ -282,14 +292,15 @@ function tool(x){
   const s=t(),m=[];
   if(x.language)m.push('<span dir="ltr">'+esc(x.language)+'</span>');
   if(x.licence&&x.licence!=="NOASSERTION")m.push('<span dir="ltr">'+esc(x.licence)+'</span>');
-  m.push('<span'+(x.upkeep==="archived"?' class="stop"':"")+'>'+s.up[x.upkeep]+'</span>','<span>'+s.upd+' '+x.pushed+'</span>','<span>'+s.star(x.stars)+'</span>');
+  m.push('<span'+(x.upkeep==="archived"?' class="stop"':"")+'>'+s.up[x.upkeep]+'</span>','<span>'+s.upd+' '+day(x.pushed)+'</span>');
+  if(x.stars)m.push('<span>'+s.star(x.stars)+'</span>');
   return '<li><a href="'+x.url+'" target="_blank" rel="noopener"><span class="name" dir="ltr">'+esc(x.repo)+'</span><p>'+note(x)+'</p>'+
     (x.supersede?'<p class="stop">'+s.supersede+' <bdi>'+esc(x.supersede)+'</bdi></p>':"")+'<small>'+m.join("")+'</small></a></li>';
 }
 
 function site(x){
   const s=t();
-  return '<li><a href="'+x.url+'" target="_blank" rel="noopener"><span class="name" dir="ltr">'+esc(x.host)+'</span><p>'+note(x)+'</p>'+
+  return '<li><a href="'+x.url+'" target="_blank" rel="noopener"><span class="name" dir="ltr">'+esc(place(x))+'</span><p>'+note(x)+'</p>'+
     (x.state!=="ok"?'<small>'+s.why[x.state]+'</small>':"")+'</a></li>';
 }
 
