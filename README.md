@@ -30,7 +30,7 @@ Every Sunday a workflow looks up each repository on GitHub and opens each site, 
 
 A renamed repository is followed to its new name. One that cannot be found is left off the page. A project that has stopped is taken out of the short lists, and where a replacement exists its entry names it.
 
-A site can answer, move, refuse automated checks or return an error of its own. Refusing a script does not mean a site has closed, so those stay with a note. Only a missing page or no answer at all removes an entry.
+A site can answer, move, refuse automated checks or return an error of its own. Refusing a script does not mean a site has closed, so those stay with a note. An entry leaves the page only when three checks in a row find no page there or get no answer.
 
 Whatever is left out is named in the log of the run.
 

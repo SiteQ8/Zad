@@ -5,9 +5,10 @@ For a repository that is its stars, licence, language, archive status and the
 date of the last push, and the state shown on the page comes from that date. A
 renamed repository is followed to its new name.
 
-What cannot be found is left off the page. A project that has stopped is taken
-out of the advice for its path. Both are named in the log of the run, so one dead
-link does not hold back the rest of the page.
+What cannot be found is left off the page: a repository at once, a site after
+three checks in a row. A project that has stopped is taken out of the advice for
+its path. Both are named in the log of the run, so one dead link does not hold
+back the rest of the page.
 
 Usage:
     GITHUB_TOKEN=... python3 scripts/build.py
@@ -37,6 +38,10 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 # monthly commits, and calling it abandoned would be wrong.
 ACTIVE_DAYS = 180
 SLOW_DAYS = 730
+
+# A site that does not answer keeps its place, marked as down, and leaves the page
+# only when three weekly checks in a row find nothing there.
+LAST_CHANCE = 3
 
 
 def api(path):
@@ -126,18 +131,27 @@ def main():
     # refuses a script is not a site that has closed.
     print(f"\nfetching {len(WEB)} web resources")
     results = check_all([w[0] for w in WEB], workers=10)
+    silent = [u for u, r in results.items() if r["state"] in ("dead", "unreachable")]
+    if silent:
+        results.update(check_all(silent, workers=2))
+    before = {x["requested"]: x for x in json.loads(OUT.read_text(encoding="utf-8")).get("sites", [])} if OUT.exists() else {}
     sites, site_faults, site_moves = [], [], []
     for url, kind, roles, note in WEB:
         r = results[url]
+        missed = 0
         if r["state"] in ("dead", "unreachable"):
-            site_faults.append(f"{url}  {r['state']} {r.get('status') or r.get('error','')}")
-            continue
+            missed = before[url].get("missed", 0) + 1 if url in before else LAST_CHANCE
+            site_faults.append(f"{url}  {r['state']} {r.get('status') or r.get('error','')}, time {missed} of {LAST_CHANCE}")
+            if missed >= LAST_CHANCE:
+                continue
+            r = {**r, "state": "down", "final": before[url]["url"]}
         if r["state"] == "moved":
             site_moves.append((url, r["final"]))
         sites.append({
             "url": r["final"], "requested": url, "kind": kind, "roles": roles,
             "note": note, "state": r["state"], "status": r["status"],
             "host": r["final"].split("/")[2] if "//" in r["final"] else url,
+            **({"missed": missed} if missed else {}),
         })
 
     if site_faults:

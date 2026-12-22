@@ -337,6 +337,10 @@
         "id": "https://ctftime.org/"
       },
       {
+        "kind": "site",
+        "id": "https://picoctf.org/"
+      },
+      {
         "kind": "repo",
         "id": "NationalSecurityAgency/ghidra"
       },
@@ -478,6 +482,10 @@
       },
       {
         "kind": "site",
+        "id": "https://crt.sh/"
+      },
+      {
+        "kind": "site",
         "id": "https://urlscan.io/"
       }
     ],
@@ -556,9 +564,10 @@
   },
   "stats": {
     "tools": 114,
-    "sites": 62,
+    "sites": 64,
     "site_states": {
       "ok": 54,
+      "down": 2,
       "moved": 2,
       "blocked": 6
     },
@@ -571,14 +580,14 @@
       "archived": 2
     },
     "per_role": {
-      "start": 26,
-      "ctf": 31,
-      "red": 52,
+      "start": 27,
+      "ctf": 32,
+      "red": 53,
       "blue": 51,
       "appsec": 30,
       "cloud": 12,
       "grc": 32,
-      "intel": 16,
+      "intel": 17,
       "ics": 7,
       "mobile": 6,
       "hardware": 4,
@@ -4481,6 +4490,20 @@
       "host": "ctftime.org"
     },
     {
+      "url": "https://picoctf.org/",
+      "requested": "https://picoctf.org/",
+      "kind": "ctf",
+      "roles": [
+        "start",
+        "ctf"
+      ],
+      "note": "Built for school students, which makes it the best on ramp for adults too.",
+      "state": "down",
+      "status": 0,
+      "host": "picoctf.org",
+      "missed": 1
+    },
+    {
       "url": "https://attack.mitre.org/",
       "requested": "https://attack.mitre.org/",
       "kind": "docs",
@@ -4760,6 +4783,20 @@
       "state": "blocked",
       "status": 403,
       "host": "search.censys.io"
+    },
+    {
+      "url": "https://crt.sh/",
+      "requested": "https://crt.sh/",
+      "kind": "lookup",
+      "roles": [
+        "intel",
+        "red"
+      ],
+      "note": "Certificate transparency search. Finds subdomains that never appear in DNS lists.",
+      "state": "down",
+      "status": 0,
+      "host": "crt.sh",
+      "missed": 1
     },
     {
       "url": "https://urlscan.io/",

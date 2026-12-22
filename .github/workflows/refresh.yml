@@ -10,6 +10,8 @@ on:
     paths:
       - .github/workflows/refresh.yml
       - data/seed.py
+      - scripts/build.py
+      - scripts/webcheck.py
       - data/web.py
       - data/notes.ar.json
       - data/notes-web.ar.json

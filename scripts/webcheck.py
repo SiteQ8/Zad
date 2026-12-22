@@ -16,7 +16,8 @@ So the classification is deliberate:
   dead        answered that the page does not exist
   unreachable no answer at all
 
-Only dead and unreachable are treated as failures. Blocked and down resources
+Only dead and unreachable are treated as failures, and even those keep their
+place until three weekly checks in a row have found nothing. Blocked and down resources
 are kept and labelled, because Cloudflare turning away a script is not evidence
 that a training platform has shut down, and a certificate search returning a
 gateway error on a bad afternoon is not evidence that it has closed. Pretending
