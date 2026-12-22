@@ -14,15 +14,15 @@ Fields:
 """
 
 KINDS = {
-    "practice": ("Practice platforms", "منصات التدرب"),
+    "practice": ("Practice platforms", "مواقع التدرب"),
     "ctf": ("Competition", "المسابقات"),
-    "docs": ("Reference and documentation", "المراجع والتوثيق"),
+    "docs": ("Reference and documentation", "المراجع"),
     "standard": ("Standards and frameworks", "المعايير والأطر"),
-    "lookup": ("Lookup and intelligence services", "خدمات البحث والاستخبارات"),
-    "sandbox": ("Online analysis", "التحليل عبر الإنترنت"),
-    "reading": ("Reading and reporting", "القراءة والتقارير"),
-    "cert": ("Certification", "الشهادات"),
-    "regional": ("Kuwait and Gulf authorities", "الجهات الكويتية والخليجية"),
+    "lookup": ("Lookup and intelligence services", "خدمات البحث"),
+    "sandbox": ("Online analysis", "التحليل على الإنترنت"),
+    "reading": ("Reading and reporting", "للقراءة"),
+    "cert": ("Certification", "الشهادات المهنية"),
+    "regional": ("Kuwait and Gulf authorities", "الجهات المنظمة في الخليج العربي"),
 }
 
 WEB = [
@@ -32,7 +32,7 @@ WEB = [
     ("https://www.hackthebox.com/", "practice", ["red", "ctf"],
      "Machines to break with no guidance. Move here once guided rooms feel slow."),
     ("https://portswigger.net/web-security", "practice", ["start", "appsec"],
-     "The Web Security Academy. Free, thorough, and the best web application training that exists."),
+     "The Web Security Academy. Free, thorough, and among the best training there is for web applications."),
     ("https://overthewire.org/wargames/", "practice", ["start", "ctf"],
      "Wargames over SSH that teach Linux and binary basics one small puzzle at a time."),
     ("https://pwn.college/", "practice", ["ctf"],
@@ -64,7 +64,7 @@ WEB = [
 
     # ---- Reference and documentation
     ("https://attack.mitre.org/", "docs", ["blue", "red", "intel", "grc"],
-     "The catalogue of adversary techniques that almost everything else maps to. Learn its structure."),
+     "The index of attacker techniques that almost everything else maps to. Learn its structure."),
     ("https://d3fend.mitre.org/", "docs", ["blue"],
      "The defensive counterpart to ATT&CK, mapping countermeasures to techniques."),
     ("https://capec.mitre.org/", "docs", ["appsec", "red"],
@@ -76,11 +76,11 @@ WEB = [
     ("https://nvd.nist.gov/", "docs", ["blue", "appsec"],
      "Severity scores, affected versions and references for published vulnerabilities."),
     ("https://owasp.org/", "docs", ["appsec", "start"],
-     "The open application security community. Most of the guides you will read start here."),
+     "The application security community. Most of the guides you will read start here."),
     ("https://gtfobins.org/", "docs", ["red", "ctf"],
      "Unix binaries that can be abused to escape restrictions or escalate. Check before giving up."),
     ("https://lolbas-project.github.io/", "docs", ["red", "blue"],
-     "The Windows equivalent, listing signed binaries that attackers live off."),
+     "Signed Windows programs that attackers use in place of their own tools."),
     ("https://book.hacktricks.wiki/", "docs", ["red", "ctf"],
      "An enormous practical wiki of techniques per situation. Messy and consistently useful."),
     ("https://www.exploit-db.com/", "docs", ["red"],
@@ -110,7 +110,7 @@ WEB = [
     ("https://www.shodan.io/", "lookup", ["intel", "red", "ics"],
      "Searches what is exposed on the internet by service rather than by page content."),
     ("https://search.censys.io/", "lookup", ["intel", "red"],
-     "The other internet wide scan index. Worth checking both, they disagree usefully."),
+     "An index of devices on the internet. Compare it with another, because each finds what the other misses."),
     ("https://crt.sh/", "lookup", ["intel", "red"],
      "Certificate transparency search. Finds subdomains that never appear in DNS lists."),
     ("https://urlscan.io/", "lookup", ["intel", "blue"],
@@ -170,5 +170,5 @@ WEB = [
     ("https://www.sama.gov.sa/en-US/", "regional", ["grc"],
      "The Saudi central bank, whose cybersecurity framework is widely used as a Gulf reference."),
     ("https://siteq8.github.io/Markaz/", "regional", ["grc", "research"],
-     "Kuwait's regulatory instruments published as open data, with crosswalks and research notes."),
+     "Kuwait's cybersecurity controls published as data, with crosswalks and research notes."),
 ]

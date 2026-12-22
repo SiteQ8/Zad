@@ -6,84 +6,84 @@
       "en": "Starting out",
       "ar": "البداية",
       "enD": "Nothing assumed. Safe places to practise and the references worth reading first.",
-      "arD": "لا يفترض شيئا مسبقا، وهي أماكن آمنة للتدرب والمراجع الجديرة بالقراءة أولا."
+      "arD": "لمن يبدأ من الصفر، أماكن آمنة للتدرب والمراجع التي تستحق أن تقرأ أولا."
     },
     {
       "id": "ctf",
       "en": "Capture the flag",
       "ar": "مسابقات التقاط العلم",
       "enD": "Binary exploitation, reversing, web, crypto, forensics and stego.",
-      "arD": "استغلال الثنائيات والهندسة العكسية والويب والتعمية والأدلة الرقمية والإخفاء."
+      "arD": "الهندسة العكسية والويب والتشفير والتحقيق الرقمي واستغلال البرامج."
     },
     {
       "id": "red",
       "en": "Offensive",
       "ar": "الأمن الهجومي",
       "enD": "Reconnaissance, scanning, exploitation and post exploitation.",
-      "arD": "الاستطلاع والمسح والاستغلال وما بعد الاستغلال."
+      "arD": "الاستطلاع والمسح والاستغلال وما بعد الدخول."
     },
     {
       "id": "blue",
       "en": "Defensive",
       "ar": "الأمن الدفاعي",
       "enD": "Detection engineering, monitoring, incident response and forensics.",
-      "arD": "هندسة الكشف والمراقبة والاستجابة للحوادث والتحليل الجنائي."
+      "arD": "قواعد الكشف والمراقبة والاستجابة للحوادث والتحقيق الرقمي."
     },
     {
       "id": "appsec",
       "en": "Application security",
       "ar": "أمن التطبيقات",
       "enD": "Finding flaws in code, dependencies and running applications.",
-      "arD": "اكتشاف العلل في الشيفرة والاعتماديات والتطبيقات العاملة."
+      "arD": "إيجاد العيوب في الشيفرة والمكتبات والتطبيقات وهي تعمل."
     },
     {
       "id": "cloud",
       "en": "Cloud and containers",
       "ar": "السحابة والحاويات",
       "enD": "Posture, policy and runtime security for cloud and Kubernetes.",
-      "arD": "الوضع الأمني والسياسات وأمن التشغيل للسحابة وكوبرنيتس."
+      "arD": "الإعدادات والسياسات والمراقبة في السحابة وكوبرنيتس."
     },
     {
       "id": "grc",
       "en": "Governance and compliance",
-      "ar": "الحوكمة والامتثال",
+      "ar": "الحوكمة والالتزام",
       "enD": "Frameworks, hardening baselines and evidence you can hand to an auditor.",
-      "arD": "الأطر وخطوط التحصين والأدلة التي تقدم للمدقق."
+      "arD": "الأطر ومعايير التحصين والأدلة التي تقدمها للمدقق."
     },
     {
       "id": "intel",
       "en": "Intelligence and OSINT",
-      "ar": "الاستخبارات والمصادر المفتوحة",
+      "ar": "استخبارات التهديدات",
       "enD": "Collecting, storing and sharing what is known about threats.",
-      "arD": "جمع ما هو معلوم عن التهديدات وحفظه ومشاركته."
+      "arD": "جمع ما يعرف عن التهديدات من المصادر العلنية وحفظه ومشاركته."
     },
     {
       "id": "ics",
       "en": "Industrial and OT",
-      "ar": "الأنظمة الصناعية والتشغيل",
+      "ar": "الأنظمة الصناعية",
       "enD": "Control systems, industrial protocols and the plant floor.",
-      "arD": "أنظمة التحكم والبروتوكولات الصناعية وأرضية المصنع."
+      "arD": "أنظمة التحكم وبروتوكولاتها وما يجري في المصنع."
     },
     {
       "id": "mobile",
       "en": "Mobile",
-      "ar": "الأجهزة المحمولة",
+      "ar": "تطبيقات الهاتف",
       "enD": "Android and iOS applications, from decompiling to runtime instrumentation.",
-      "arD": "تطبيقات أندرويد وآي أو إس، من فك الترجمة إلى التعديل وقت التشغيل."
+      "arD": "تطبيقات أندرويد وآيفون، من قراءة شيفرتها إلى مراقبتها وهي تعمل."
     },
     {
       "id": "hardware",
       "en": "Hardware and radio",
       "ar": "العتاد والراديو",
       "enD": "Firmware, radio frequency and physical interfaces.",
-      "arD": "البرامج الثابتة والترددات الراديوية والواجهات المادية."
+      "arD": "البرامج الثابتة وموجات الراديو والمنافذ المادية."
     },
     {
       "id": "research",
       "en": "Malware and research",
       "ar": "البرمجيات الخبيثة والبحث",
       "enD": "Analysing samples safely and building on the work of others.",
-      "arD": "تحليل العينات بأمان والبناء على عمل الآخرين."
+      "arD": "تحليل العينات بأمان والبناء على ما سبق إليه غيرك."
     }
   ],
   "categories": {
@@ -97,11 +97,11 @@
     },
     "recon": {
       "en": "Recon and discovery",
-      "ar": "الاستطلاع والاكتشاف"
+      "ar": "الاستطلاع"
     },
     "scan": {
       "en": "Scanners",
-      "ar": "الماسحات"
+      "ar": "أدوات المسح"
     },
     "exploit": {
       "en": "Exploitation",
@@ -109,11 +109,11 @@
     },
     "postex": {
       "en": "Post exploitation",
-      "ar": "ما بعد الاستغلال"
+      "ar": "ما بعد الدخول"
     },
     "passwords": {
       "en": "Passwords and hashes",
-      "ar": "كلمات المرور والبصمات"
+      "ar": "كلمات المرور"
     },
     "reverse": {
       "en": "Reverse engineering",
@@ -121,19 +121,19 @@
     },
     "pwn": {
       "en": "Binary exploitation",
-      "ar": "استغلال الثنائيات"
+      "ar": "استغلال البرامج"
     },
     "forensics": {
       "en": "Forensics",
-      "ar": "التحليل الجنائي"
+      "ar": "التحقيق الرقمي"
     },
     "stego": {
       "en": "Stego and crypto puzzles",
-      "ar": "الإخفاء وألغاز التعمية"
+      "ar": "النصوص المخفية وألغاز التشفير"
     },
     "detect": {
       "en": "Detection engineering",
-      "ar": "هندسة الكشف"
+      "ar": "قواعد الكشف"
     },
     "monitor": {
       "en": "Monitoring platforms",
@@ -145,27 +145,27 @@
     },
     "sast": {
       "en": "Code and dependency analysis",
-      "ar": "تحليل الشيفرة والاعتماديات"
+      "ar": "تحليل الشيفرة والمكتبات"
     },
     "dast": {
       "en": "Running application testing",
-      "ar": "اختبار التطبيقات العاملة"
+      "ar": "اختبار التطبيقات وهي تعمل"
     },
     "secrets": {
       "en": "Secret detection",
-      "ar": "كشف الأسرار"
+      "ar": "كشف المفاتيح وكلمات المرور"
     },
     "fuzz": {
       "en": "Fuzzing",
-      "ar": "الاختبار العشوائي"
+      "ar": "المدخلات العشوائية"
     },
     "posture": {
       "en": "Posture and policy",
-      "ar": "الوضع الأمني والسياسات"
+      "ar": "الإعدادات والسياسات"
     },
     "runtime": {
       "en": "Runtime protection",
-      "ar": "حماية وقت التشغيل"
+      "ar": "المراقبة وقت التشغيل"
     },
     "hardening": {
       "en": "Hardening and audit",
@@ -173,11 +173,11 @@
     },
     "framework": {
       "en": "Frameworks and content",
-      "ar": "الأطر والمحتوى"
+      "ar": "الأطر ومحتواها"
     },
     "osint": {
       "en": "Open source intelligence",
-      "ar": "الاستخبارات مفتوحة المصدر"
+      "ar": "المصادر العلنية"
     },
     "tip": {
       "en": "Threat intelligence platforms",
@@ -193,7 +193,7 @@
     },
     "mobile": {
       "en": "Mobile analysis",
-      "ar": "تحليل التطبيقات المحمولة"
+      "ar": "تحليل تطبيقات الهاتف"
     },
     "firmware": {
       "en": "Firmware and hardware",
@@ -209,17 +209,17 @@
     },
     "c2": {
       "en": "Command and control",
-      "ar": "القيادة والسيطرة"
+      "ar": "القيادة والتحكم"
     },
     "packets": {
       "en": "Packet crafting",
-      "ar": "صياغة الحزم"
+      "ar": "صناعة الحزم"
     }
   },
   "kinds": {
     "practice": {
       "en": "Practice platforms",
-      "ar": "منصات التدرب"
+      "ar": "مواقع التدرب"
     },
     "ctf": {
       "en": "Competition",
@@ -227,7 +227,7 @@
     },
     "docs": {
       "en": "Reference and documentation",
-      "ar": "المراجع والتوثيق"
+      "ar": "المراجع"
     },
     "standard": {
       "en": "Standards and frameworks",
@@ -235,23 +235,23 @@
     },
     "lookup": {
       "en": "Lookup and intelligence services",
-      "ar": "خدمات البحث والاستخبارات"
+      "ar": "خدمات البحث"
     },
     "sandbox": {
       "en": "Online analysis",
-      "ar": "التحليل عبر الإنترنت"
+      "ar": "التحليل على الإنترنت"
     },
     "reading": {
       "en": "Reading and reporting",
-      "ar": "القراءة والتقارير"
+      "ar": "للقراءة"
     },
     "cert": {
       "en": "Certification",
-      "ar": "الشهادات"
+      "ar": "الشهادات المهنية"
     },
     "regional": {
       "en": "Kuwait and Gulf authorities",
-      "ar": "الجهات الكويتية والخليجية"
+      "ar": "الجهات المنظمة في الخليج العربي"
     }
   },
   "paths": [
@@ -259,7 +259,7 @@
       "en": "See a vulnerability work",
       "ar": "شاهد ثغرة تعمل",
       "enD": "Before any theory, break something on purpose in a place built for it.",
-      "arD": "قبل أي نظرية، اكسر شيئا عن قصد في مكان بُني لذلك.",
+      "arD": "اكسر شيئا عن قصد في مكان صنع لذلك، قبل أن تقرأ أي نظرية.",
       "steps": [
         "digininja/DVWA",
         "juice-shop/juice-shop"
@@ -269,7 +269,7 @@
       "en": "Read the traffic",
       "ar": "اقرأ حركة الشبكة",
       "enD": "Most of security is noticing what is on the wire. Capture your own traffic first.",
-      "arD": "أكثر الأمن انتباه إلى ما يجري على السلك، فالتقط حركتك أنت أولا.",
+      "arD": "معظم العمل الأمني ملاحظة ما يمر في الشبكة، فابدأ بحركة جهازك.",
       "steps": [
         "wireshark/wireshark",
         "nmap/nmap"
@@ -277,9 +277,9 @@
     },
     {
       "en": "Learn what to look for",
-      "ar": "تعلّم ما الذي تبحث عنه",
+      "ar": "اعرف ما تبحث عنه",
       "enD": "Now the references make sense, because you have seen the thing they describe.",
-      "arD": "الآن تصير المراجع مفهومة لأنك رأيت ما تصفه.",
+      "arD": "ستفهم المراجع الآن لأنك رأيت ما تصفه.",
       "steps": [
         "OWASP/wstg",
         "OWASP/CheatSheetSeries",
@@ -288,9 +288,9 @@
     },
     {
       "en": "Build a lab you can break",
-      "ar": "ابنِ مختبرا تكسره",
+      "ar": "جهز مختبرا تكسره",
       "enD": "A target you control, so you can be wrong repeatedly and cheaply.",
-      "arD": "هدف تملكه كي تخطئ مرارا وبلا كلفة.",
+      "arD": "هدف تملكه، تخطئ فيه كما تشاء ولا يكلفك شيئا.",
       "steps": [
         "vulhub/vulhub",
         "rapid7/metasploitable3"
@@ -300,7 +300,7 @@
       "en": "Pick a direction",
       "ar": "اختر اتجاها",
       "enD": "Try one tool from a path that interests you. The choice is reversible.",
-      "arD": "جرّب أداة واحدة من مسار يثير اهتمامك، والاختيار قابل للعدول عنه.",
+      "arD": "جرب أداة واحدة من مسار يعجبك، وتستطيع أن تغير رأيك.",
       "steps": [
         "zaproxy/zaproxy",
         "SigmaHQ/sigma",
@@ -598,6 +598,7 @@
   "tools": [
     {
       "repo": "trimstray/the-book-of-secret-knowledge",
+      "seed": "trimstray/the-book-of-secret-knowledge",
       "name": "the-book-of-secret-knowledge",
       "owner": "trimstray",
       "category": "reference",
@@ -605,7 +606,6 @@
         "start"
       ],
       "note": "A wide index of tools and one-liners. Useful for finding out what exists.",
-      "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
       "language": "",
       "stars": 242431,
       "licence": "MIT",
@@ -639,6 +639,7 @@
     },
     {
       "repo": "sherlock-project/sherlock",
+      "seed": "sherlock-project/sherlock",
       "name": "sherlock",
       "owner": "sherlock-project",
       "category": "osint",
@@ -646,7 +647,6 @@
         "intel"
       ],
       "note": "Finds a username across social networks.",
-      "description": "Hunt down social media accounts by username across social networks",
       "language": "Python",
       "stars": 91037,
       "licence": "MIT",
@@ -677,6 +677,7 @@
     },
     {
       "repo": "swisskyrepo/PayloadsAllTheThings",
+      "seed": "swisskyrepo/PayloadsAllTheThings",
       "name": "PayloadsAllTheThings",
       "owner": "swisskyrepo",
       "category": "reference",
@@ -686,7 +687,6 @@
         "red"
       ],
       "note": "Payloads and bypasses per vulnerability class. The reference you will keep open.",
-      "description": "A list of useful payloads and bypass for Web Application Security and Pentest/CTF",
       "language": "Python",
       "stars": 80688,
       "licence": "MIT",
@@ -718,6 +718,7 @@
     },
     {
       "repo": "NationalSecurityAgency/ghidra",
+      "seed": "NationalSecurityAgency/ghidra",
       "name": "ghidra",
       "owner": "NationalSecurityAgency",
       "category": "reverse",
@@ -725,8 +726,7 @@
         "ctf",
         "research"
       ],
-      "note": "A full reverse engineering suite with a decompiler, free and open. The default starting point.",
-      "description": "Ghidra is a software reverse engineering (SRE) framework",
+      "note": "A full reverse engineering suite with a decompiler, free to use. Where most people start.",
       "language": "Java",
       "stars": 74519,
       "licence": "Apache-2.0",
@@ -744,6 +744,7 @@
     },
     {
       "repo": "danielmiessler/SecLists",
+      "seed": "danielmiessler/SecLists",
       "name": "SecLists",
       "owner": "danielmiessler",
       "category": "reference",
@@ -753,7 +754,6 @@
         "appsec"
       ],
       "note": "Wordlists for usernames, passwords, directories and payloads. Almost every tool wants one.",
-      "description": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.",
       "language": "PHP",
       "stars": 73328,
       "licence": "MIT",
@@ -767,6 +767,7 @@
     },
     {
       "repo": "skylot/jadx",
+      "seed": "skylot/jadx",
       "name": "jadx",
       "owner": "skylot",
       "category": "mobile",
@@ -775,7 +776,6 @@
         "ctf"
       ],
       "note": "Decompiles an Android package back to readable Java. Often the whole job.",
-      "description": "Dex to Java decompiler",
       "language": "Java",
       "stars": 50364,
       "licence": "Apache-2.0",
@@ -794,6 +794,7 @@
     },
     {
       "repo": "rapid7/metasploit-framework",
+      "seed": "rapid7/metasploit-framework",
       "name": "metasploit-framework",
       "owner": "rapid7",
       "category": "exploit",
@@ -802,7 +803,6 @@
         "start"
       ],
       "note": "The exploitation framework. Worth learning for the workflow as much as the exploits.",
-      "description": "Metasploit Framework",
       "language": "Ruby",
       "stars": 38951,
       "licence": "NOASSERTION",
@@ -818,6 +818,7 @@
     },
     {
       "repo": "sqlmapproject/sqlmap",
+      "seed": "sqlmapproject/sqlmap",
       "name": "sqlmap",
       "owner": "sqlmapproject",
       "category": "exploit",
@@ -826,7 +827,6 @@
         "appsec"
       ],
       "note": "Automated SQL injection detection and exploitation. Understand the injection first.",
-      "description": "Automatic SQL injection and database takeover tool",
       "language": "Python",
       "stars": 38374,
       "licence": "NOASSERTION",
@@ -856,6 +856,7 @@
     },
     {
       "repo": "aquasecurity/trivy",
+      "seed": "aquasecurity/trivy",
       "name": "trivy",
       "owner": "aquasecurity",
       "category": "sast",
@@ -864,7 +865,6 @@
         "cloud"
       ],
       "note": "Scans images, filesystems and repositories for vulnerabilities and misconfiguration.",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "stars": 37813,
       "licence": "Apache-2.0",
@@ -894,6 +894,7 @@
     },
     {
       "repo": "OWASP/CheatSheetSeries",
+      "seed": "OWASP/CheatSheetSeries",
       "name": "CheatSheetSeries",
       "owner": "OWASP",
       "category": "reference",
@@ -902,7 +903,6 @@
         "appsec"
       ],
       "note": "Short, specific guidance per topic. The answer to how should I actually do this.",
-      "description": "The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.",
       "language": "Python",
       "stars": 33104,
       "licence": "CC-BY-SA-4.0",
@@ -924,6 +924,7 @@
     },
     {
       "repo": "projectdiscovery/nuclei",
+      "seed": "projectdiscovery/nuclei",
       "name": "nuclei",
       "owner": "projectdiscovery",
       "category": "scan",
@@ -932,7 +933,6 @@
         "appsec"
       ],
       "note": "Template driven vulnerability scanning. The template library is the real product.",
-      "description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.",
       "language": "Go",
       "stars": 31051,
       "licence": "MIT",
@@ -958,6 +958,7 @@
     },
     {
       "repo": "gitleaks/gitleaks",
+      "seed": "gitleaks/gitleaks",
       "name": "gitleaks",
       "owner": "gitleaks",
       "category": "secrets",
@@ -966,7 +967,6 @@
         "red"
       ],
       "note": "Finds secrets in git history, not just the working tree.",
-      "description": "Find secrets with Gitleaks 🔑",
       "language": "Go",
       "stars": 29139,
       "licence": "MIT",
@@ -1001,6 +1001,7 @@
     },
     {
       "repo": "trufflesecurity/trufflehog",
+      "seed": "trufflesecurity/trufflehog",
       "name": "trufflehog",
       "owner": "trufflesecurity",
       "category": "secrets",
@@ -1009,7 +1010,6 @@
         "red"
       ],
       "note": "Secret scanning that verifies whether a found credential is actually live.",
-      "description": "Find, verify, and analyze leaked credentials",
       "language": "Go",
       "stars": 27705,
       "licence": "AGPL-3.0",
@@ -1036,6 +1036,7 @@
     },
     {
       "repo": "hashcat/hashcat",
+      "seed": "hashcat/hashcat",
       "name": "hashcat",
       "owner": "hashcat",
       "category": "passwords",
@@ -1044,7 +1045,6 @@
         "ctf"
       ],
       "note": "GPU password recovery. Fast, and the rule engine repays study.",
-      "description": "World's fastest and most advanced password recovery utility",
       "language": "C",
       "stars": 26716,
       "licence": "",
@@ -1067,6 +1067,7 @@
     },
     {
       "repo": "iBotPeaches/Apktool",
+      "seed": "iBotPeaches/Apktool",
       "name": "Apktool",
       "owner": "iBotPeaches",
       "category": "mobile",
@@ -1074,7 +1075,6 @@
         "mobile"
       ],
       "note": "Unpacks and repacks Android applications, so you can change resources and rebuild.",
-      "description": "A tool for reverse engineering Android apk files",
       "language": "Java",
       "stars": 25488,
       "licence": "Apache-2.0",
@@ -1095,6 +1095,7 @@
     },
     {
       "repo": "radareorg/radare2",
+      "seed": "radareorg/radare2",
       "name": "radare2",
       "owner": "radareorg",
       "category": "reverse",
@@ -1103,7 +1104,6 @@
         "research"
       ],
       "note": "Command line reverse engineering framework. Steep, fast, scriptable.",
-      "description": "UNIX-like reverse engineering framework and command-line toolset",
       "language": "C",
       "stars": 24749,
       "licence": "NOASSERTION",
@@ -1128,6 +1128,7 @@
     },
     {
       "repo": "frida/frida",
+      "seed": "frida/frida",
       "name": "frida",
       "owner": "frida",
       "category": "mobile",
@@ -1137,7 +1138,6 @@
         "red"
       ],
       "note": "Injects into a running process so you can watch and change what it does. Not only mobile, but that is where it shines.",
-      "description": "Main repo for hosting release binaries",
       "language": "Meson",
       "stars": 21862,
       "licence": "NOASSERTION",
@@ -1155,6 +1155,7 @@
     },
     {
       "repo": "smicallef/spiderfoot",
+      "seed": "smicallef/spiderfoot",
       "name": "spiderfoot",
       "owner": "smicallef",
       "category": "osint",
@@ -1163,7 +1164,6 @@
         "red"
       ],
       "note": "Automates OSINT collection across a large number of modules.",
-      "description": "SpiderFoot automates OSINT for threat intelligence and mapping your attack surface.",
       "language": "Python",
       "stars": 21772,
       "licence": "MIT",
@@ -1197,6 +1197,7 @@
     },
     {
       "repo": "MobSF/Mobile-Security-Framework-MobSF",
+      "seed": "MobSF/Mobile-Security-Framework-MobSF",
       "name": "Mobile-Security-Framework-MobSF",
       "owner": "MobSF",
       "category": "mobile",
@@ -1205,7 +1206,6 @@
         "appsec"
       ],
       "note": "Static and dynamic analysis for Android and iOS in one place. The usual first stop.",
-      "description": "Mobile Security Framework (MobSF) is an automated, all-in-one mobile application (Android/iOS/Windows) pen-testing, malware analysis and security assessment framework capable of performing static and dynamic analysis.",
       "language": "JavaScript",
       "stars": 21716,
       "licence": "GPL-3.0",
@@ -1239,6 +1239,7 @@
     },
     {
       "repo": "vulhub/vulhub",
+      "seed": "vulhub/vulhub",
       "name": "vulhub",
       "owner": "vulhub",
       "category": "practice",
@@ -1247,7 +1248,6 @@
         "red"
       ],
       "note": "Pre-built vulnerable environments in Docker, one per CVE. Reproduce a real bug in a minute.",
-      "description": "Pre-Built Vulnerable Environments Based on Docker-Compose",
       "language": "Dockerfile",
       "stars": 21213,
       "licence": "MIT",
@@ -1267,6 +1267,7 @@
     },
     {
       "repo": "peass-ng/PEASS-ng",
+      "seed": "peass-ng/PEASS-ng",
       "name": "PEASS-ng",
       "owner": "peass-ng",
       "category": "privesc",
@@ -1274,7 +1275,6 @@
         "red"
       ],
       "note": "Enumerates every local privilege escalation path on Linux and Windows and ranks what it finds.",
-      "description": "PEASS - Privilege Escalation Awesome Scripts SUITE (with colors)",
       "language": "C#",
       "stars": 20473,
       "licence": "NOASSERTION",
@@ -1308,6 +1308,7 @@
     },
     {
       "repo": "rizinorg/cutter",
+      "seed": "rizinorg/cutter",
       "name": "cutter",
       "owner": "rizinorg",
       "category": "reverse",
@@ -1316,7 +1317,6 @@
         "research"
       ],
       "note": "A graphical front end for rizin, for when the command line is in the way.",
-      "description": "Free and Open Source Reverse Engineering Platform powered by rizin",
       "language": "C++",
       "stars": 19688,
       "licence": "GPL-3.0",
@@ -1336,6 +1336,7 @@
     },
     {
       "repo": "laramies/theHarvester",
+      "seed": "laramies/theHarvester",
       "name": "theHarvester",
       "owner": "laramies",
       "category": "osint",
@@ -1344,7 +1345,6 @@
         "red"
       ],
       "note": "Collects emails, subdomains and hosts from public sources. An early recon step.",
-      "description": "E-mails, subdomains and names Harvester - OSINT",
       "language": "Python",
       "stars": 17314,
       "licence": "",
@@ -1369,14 +1369,14 @@
     },
     {
       "repo": "wazuh/wazuh",
+      "seed": "wazuh/wazuh",
       "name": "wazuh",
       "owner": "wazuh",
       "category": "monitor",
       "roles": [
         "blue"
       ],
-      "note": "Open host monitoring with file integrity, log analysis and compliance checks.",
-      "description": "Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads.",
+      "note": "Host monitoring with file integrity, log analysis and compliance checks.",
       "language": "C++",
       "stars": 16791,
       "licence": "NOASSERTION",
@@ -1411,6 +1411,7 @@
     },
     {
       "repo": "ffuf/ffuf",
+      "seed": "ffuf/ffuf",
       "name": "ffuf",
       "owner": "ffuf",
       "category": "recon",
@@ -1419,7 +1420,6 @@
         "appsec"
       ],
       "note": "Fast web fuzzing for directories, parameters and virtual hosts.",
-      "description": "Fast web fuzzer written in Go",
       "language": "Go",
       "stars": 16648,
       "licence": "MIT",
@@ -1438,6 +1438,7 @@
     },
     {
       "repo": "semgrep/semgrep",
+      "seed": "semgrep/semgrep",
       "name": "semgrep",
       "owner": "semgrep",
       "category": "sast",
@@ -1445,7 +1446,6 @@
         "appsec"
       ],
       "note": "Static analysis where rules look like the code they match. Easy to write your own.",
-      "description": "Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.",
       "language": "OCaml",
       "stars": 16533,
       "licence": "LGPL-2.1",
@@ -1472,6 +1472,7 @@
     },
     {
       "repo": "CISOfy/lynis",
+      "seed": "CISOfy/lynis",
       "name": "lynis",
       "owner": "CISOfy",
       "category": "hardening",
@@ -1480,7 +1481,6 @@
         "blue"
       ],
       "note": "Host hardening audit for Unix systems. Produces findings you can act on the same day.",
-      "description": "Lynis - Security auditing tool for Linux, macOS, and UNIX-based systems. Assists with compliance testing (HIPAA/ISO27001/PCI DSS) and system hardening. Agentless, and installation optional.",
       "language": "Shell",
       "stars": 16297,
       "licence": "GPL-3.0",
@@ -1515,6 +1515,7 @@
     },
     {
       "repo": "fortra/impacket",
+      "seed": "fortra/impacket",
       "name": "impacket",
       "owner": "fortra",
       "category": "postex",
@@ -1523,7 +1524,6 @@
         "blue"
       ],
       "note": "Python implementations of network protocols. The backbone of most Windows attack tooling.",
-      "description": "Impacket is a collection of Python classes for working with network protocols.",
       "language": "Python",
       "stars": 16070,
       "licence": "NOASSERTION",
@@ -1548,6 +1548,7 @@
     },
     {
       "repo": "zaproxy/zaproxy",
+      "seed": "zaproxy/zaproxy",
       "name": "zaproxy",
       "owner": "zaproxy",
       "category": "dast",
@@ -1555,8 +1556,7 @@
         "appsec",
         "start"
       ],
-      "note": "An intercepting proxy and scanner. The open alternative for learning web testing.",
-      "description": "The ZAP by Checkmarx Core project",
+      "note": "An intercepting proxy and scanner. The free choice for learning web testing.",
       "language": "Java",
       "stars": 15742,
       "licence": "Apache-2.0",
@@ -1580,6 +1580,7 @@
     },
     {
       "repo": "s0md3v/XSStrike",
+      "seed": "s0md3v/XSStrike",
       "name": "XSStrike",
       "owner": "s0md3v",
       "category": "exploit",
@@ -1588,7 +1589,6 @@
         "appsec"
       ],
       "note": "Cross site scripting detection that checks context rather than firing payloads blindly.",
-      "description": "Most advanced XSS scanner.",
       "language": "Python",
       "stars": 15170,
       "licence": "GPL-3.0",
@@ -1611,6 +1611,7 @@
     },
     {
       "repo": "owasp-amass/amass",
+      "seed": "owasp-amass/amass",
       "name": "amass",
       "owner": "owasp-amass",
       "category": "recon",
@@ -1619,7 +1620,6 @@
         "red"
       ],
       "note": "In depth attack surface mapping and external asset discovery.",
-      "description": "In-depth attack surface mapping and asset discovery",
       "language": "Go",
       "stars": 15115,
       "licence": "NOASSERTION",
@@ -1647,6 +1647,7 @@
     },
     {
       "repo": "prowler-cloud/prowler",
+      "seed": "prowler-cloud/prowler",
       "name": "prowler",
       "owner": "prowler-cloud",
       "category": "posture",
@@ -1655,7 +1656,6 @@
         "grc"
       ],
       "note": "Security assessment across AWS, Azure and GCP with compliance frameworks built in.",
-      "description": "Prowler is the world’s most widely used open-source cloud security platform that automates security and compliance across any cloud environment.",
       "language": "Python",
       "stars": 14765,
       "licence": "Apache-2.0",
@@ -1690,6 +1690,7 @@
     },
     {
       "repo": "maurosoria/dirsearch",
+      "seed": "maurosoria/dirsearch",
       "name": "dirsearch",
       "owner": "maurosoria",
       "category": "recon",
@@ -1697,7 +1698,6 @@
         "red"
       ],
       "note": "Web path discovery with sensible defaults for someone starting out.",
-      "description": "Web path scanner",
       "language": "Python",
       "stars": 14697,
       "licence": "",
@@ -1732,6 +1732,7 @@
     },
     {
       "repo": "projectdiscovery/subfinder",
+      "seed": "projectdiscovery/subfinder",
       "name": "subfinder",
       "owner": "projectdiscovery",
       "category": "recon",
@@ -1739,7 +1740,6 @@
         "red"
       ],
       "note": "Passive subdomain discovery across many sources.",
-      "description": "Fast passive subdomain enumeration tool.",
       "language": "Go",
       "stars": 14391,
       "licence": "MIT",
@@ -1761,6 +1761,7 @@
     },
     {
       "repo": "ReFirmLabs/binwalk",
+      "seed": "ReFirmLabs/binwalk",
       "name": "binwalk",
       "owner": "ReFirmLabs",
       "category": "firmware",
@@ -1769,7 +1770,6 @@
         "research"
       ],
       "note": "Finds and extracts filesystems and executables inside a firmware image.",
-      "description": "Firmware Analysis Tool",
       "language": "Rust",
       "stars": 14319,
       "licence": "MIT",
@@ -1783,6 +1783,7 @@
     },
     {
       "repo": "OJ/gobuster",
+      "seed": "OJ/gobuster",
       "name": "gobuster",
       "owner": "OJ",
       "category": "recon",
@@ -1790,7 +1791,6 @@
         "red"
       ],
       "note": "Directory, DNS and virtual host brute forcing. Simple and quick.",
-      "description": "Directory/File, DNS and VHost busting tool written in Go",
       "language": "Go",
       "stars": 14086,
       "licence": "Apache-2.0",
@@ -1810,6 +1810,7 @@
     },
     {
       "repo": "juice-shop/juice-shop",
+      "seed": "juice-shop/juice-shop",
       "name": "juice-shop",
       "owner": "juice-shop",
       "category": "practice",
@@ -1818,7 +1819,6 @@
         "appsec"
       ],
       "note": "A deliberately broken web shop covering the whole OWASP Top 10. The usual first target.",
-      "description": "OWASP Juice Shop: Probably the most modern and sophisticated insecure web application",
       "language": "TypeScript",
       "stars": 13796,
       "licence": "MIT",
@@ -1847,6 +1847,7 @@
     },
     {
       "repo": "Gallopsled/pwntools",
+      "seed": "Gallopsled/pwntools",
       "name": "pwntools",
       "owner": "Gallopsled",
       "category": "pwn",
@@ -1854,7 +1855,6 @@
         "ctf"
       ],
       "note": "The exploit development library. Turns a page of socket handling into three lines.",
-      "description": "CTF framework and exploit development library",
       "language": "Python",
       "stars": 13676,
       "licence": "NOASSERTION",
@@ -1888,6 +1888,7 @@
     },
     {
       "repo": "digininja/DVWA",
+      "seed": "digininja/DVWA",
       "name": "DVWA",
       "owner": "digininja",
       "category": "practice",
@@ -1895,7 +1896,6 @@
         "start"
       ],
       "note": "Damn Vulnerable Web Application. Small, old, and still the clearest way to see a SQL injection work.",
-      "description": "Damn Vulnerable Web Application (DVWA)",
       "language": "PHP",
       "stars": 13619,
       "licence": "GPL-3.0",
@@ -1917,6 +1917,7 @@
     },
     {
       "repo": "openwall/john",
+      "seed": "openwall/john",
       "name": "john",
       "owner": "openwall",
       "category": "passwords",
@@ -1925,7 +1926,6 @@
         "ctf"
       ],
       "note": "John the Ripper. Handles more formats than anything else.",
-      "description": "John the Ripper jumbo - advanced offline password cracker, which supports hundreds of hash and cipher types, and runs on many operating systems, CPUs, GPUs, and even some FPGAs",
       "language": "C",
       "stars": 13598,
       "licence": "NOASSERTION",
@@ -1956,6 +1956,7 @@
     },
     {
       "repo": "nmap/nmap",
+      "seed": "nmap/nmap",
       "name": "nmap",
       "owner": "nmap",
       "category": "scan",
@@ -1964,7 +1965,6 @@
         "start"
       ],
       "note": "Port and service discovery, plus a scripting engine most people never touch. Learn it properly.",
-      "description": "Nmap - the Network Mapper. Github mirror of official SVN repository.",
       "language": "C",
       "stars": 13532,
       "licence": "NOASSERTION",
@@ -1996,6 +1996,7 @@
     },
     {
       "repo": "OWASP/mastg",
+      "seed": "OWASP/mastg",
       "name": "mastg",
       "owner": "OWASP",
       "category": "reference",
@@ -2004,7 +2005,6 @@
         "start"
       ],
       "note": "The Mobile Application Security Testing Guide. What to test on a phone and why.",
-      "description": "The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes technical processes for verifying the OWASP Mobile Security Weakness Enumeration (MASWE) weaknesses, which are in alignment with the OWASP MASVS.",
       "language": "Python",
       "stars": 13156,
       "licence": "CC-BY-SA-4.0",
@@ -2038,6 +2038,7 @@
     },
     {
       "repo": "anchore/grype",
+      "seed": "anchore/grype",
       "name": "grype",
       "owner": "anchore",
       "category": "sast",
@@ -2046,7 +2047,6 @@
         "cloud"
       ],
       "note": "Vulnerability scanning for container images and filesystems.",
-      "description": "A vulnerability scanner for container images and filesystems",
       "language": "Go",
       "stars": 12844,
       "licence": "Apache-2.0",
@@ -2076,6 +2076,7 @@
     },
     {
       "repo": "google/oss-fuzz",
+      "seed": "google/oss-fuzz",
       "name": "oss-fuzz",
       "owner": "google",
       "category": "fuzz",
@@ -2084,7 +2085,6 @@
         "appsec"
       ],
       "note": "Continuous fuzzing for open source projects, and a good model to copy.",
-      "description": "OSS-Fuzz - continuous fuzzing for open source software.",
       "language": "Shell",
       "stars": 12624,
       "licence": "Apache-2.0",
@@ -2105,6 +2105,7 @@
     },
     {
       "repo": "secdev/scapy",
+      "seed": "secdev/scapy",
       "name": "scapy",
       "owner": "secdev",
       "category": "packets",
@@ -2115,7 +2116,6 @@
         "ics"
       ],
       "note": "Craft, send and dissect packets from Python. When no tool exists for a protocol, this is how you make one.",
-      "description": "Scapy: the Python-based interactive packet manipulation program & library.",
       "language": "Python",
       "stars": 12523,
       "licence": "GPL-2.0",
@@ -2145,6 +2145,7 @@
     },
     {
       "repo": "redcanaryco/atomic-red-team",
+      "seed": "redcanaryco/atomic-red-team",
       "name": "atomic-red-team",
       "owner": "redcanaryco",
       "category": "detect",
@@ -2153,7 +2154,6 @@
         "red"
       ],
       "note": "Small tests mapped to ATT&CK, so you can check whether your detections actually fire.",
-      "description": "Small and highly portable detection tests based on MITRE's ATT&CK.",
       "language": "C",
       "stars": 12493,
       "licence": "MIT",
@@ -2170,6 +2170,7 @@
     },
     {
       "repo": "open-policy-agent/opa",
+      "seed": "open-policy-agent/opa",
       "name": "opa",
       "owner": "open-policy-agent",
       "category": "posture",
@@ -2178,7 +2179,6 @@
         "grc"
       ],
       "note": "General policy engine. Write the rule once and enforce it anywhere.",
-      "description": "Open Policy Agent (OPA) is an open source, general-purpose policy engine.",
       "language": "Go",
       "stars": 12205,
       "licence": "Apache-2.0",
@@ -2201,14 +2201,14 @@
     },
     {
       "repo": "BishopFox/sliver",
+      "seed": "BishopFox/sliver",
       "name": "sliver",
       "owner": "BishopFox",
       "category": "c2",
       "roles": [
         "red"
       ],
-      "note": "A modern open command and control framework, useful for understanding implant design.",
-      "description": "Adversary Emulation Framework",
+      "note": "A recent command and control framework, free to use and good for understanding implant design.",
       "language": "Go",
       "stars": 11791,
       "licence": "GPL-3.0",
@@ -2238,6 +2238,7 @@
     },
     {
       "repo": "horsicq/Detect-It-Easy",
+      "seed": "horsicq/Detect-It-Easy",
       "name": "Detect-It-Easy",
       "owner": "horsicq",
       "category": "malware",
@@ -2246,7 +2247,6 @@
         "ctf"
       ],
       "note": "Identifies packers, compilers and protectors. The first thing to run on an unknown file.",
-      "description": "Program for determining types of files for Windows, Linux and MacOS.",
       "language": "JavaScript",
       "stars": 11492,
       "licence": "MIT",
@@ -2281,6 +2281,7 @@
     },
     {
       "repo": "SigmaHQ/sigma",
+      "seed": "SigmaHQ/sigma",
       "name": "sigma",
       "owner": "SigmaHQ",
       "category": "detect",
@@ -2288,7 +2289,6 @@
         "blue"
       ],
       "note": "A vendor neutral format for detection rules, plus a large rule library. Write once, convert.",
-      "description": "Main Sigma Rule Repository",
       "language": "Python",
       "stars": 10992,
       "licence": "NOASSERTION",
@@ -2312,14 +2312,14 @@
     },
     {
       "repo": "pwndbg/pwndbg",
+      "seed": "pwndbg/pwndbg",
       "name": "pwndbg",
       "owner": "pwndbg",
       "category": "pwn",
       "roles": [
         "ctf"
       ],
-      "note": "The other gdb enhancement. Try both and keep whichever you read faster.",
-      "description": "Exploit Development and Reverse Engineering with GDB & LLDB Made Easy",
+      "note": "A gdb enhancement for exploitation. Try it beside the others and keep the one you read fastest.",
       "language": "Python",
       "stars": 10836,
       "licence": "MIT",
@@ -2352,6 +2352,7 @@
     },
     {
       "repo": "projectdiscovery/httpx",
+      "seed": "projectdiscovery/httpx",
       "name": "httpx",
       "owner": "projectdiscovery",
       "category": "recon",
@@ -2359,7 +2360,6 @@
         "red"
       ],
       "note": "Probes a list of hosts and tells you what is actually serving HTTP.",
-      "description": "httpx is a fast and multi-purpose HTTP toolkit that allows running multiple probes using the retryablehttp library.",
       "language": "Go",
       "stars": 10367,
       "licence": "MIT",
@@ -2384,6 +2384,7 @@
     },
     {
       "repo": "OpenCTI-Platform/opencti",
+      "seed": "OpenCTI-Platform/opencti",
       "name": "opencti",
       "owner": "OpenCTI-Platform",
       "category": "tip",
@@ -2391,7 +2392,6 @@
         "intel"
       ],
       "note": "Knowledge graph for threat intelligence, structured around STIX.",
-      "description": "Open Cyber Threat Intelligence Platform",
       "language": "TypeScript",
       "stars": 9902,
       "licence": "NOASSERTION",
@@ -2413,6 +2413,7 @@
     },
     {
       "repo": "VirusTotal/yara",
+      "seed": "VirusTotal/yara",
       "name": "yara",
       "owner": "VirusTotal",
       "category": "detect",
@@ -2421,7 +2422,6 @@
         "research"
       ],
       "note": "Pattern matching for files. How malware families are described and identified.",
-      "description": "The pattern matching swiss knife",
       "language": "C",
       "stars": 9850,
       "licence": "BSD-3-Clause",
@@ -2435,6 +2435,7 @@
     },
     {
       "repo": "wireshark/wireshark",
+      "seed": "wireshark/wireshark",
       "name": "wireshark",
       "owner": "wireshark",
       "category": "forensics",
@@ -2444,7 +2445,6 @@
         "start"
       ],
       "note": "Packet analysis. The tool you reach for when the answer is in the traffic.",
-      "description": "Read-only mirror of Wireshark's Git repository at https://gitlab.com/wireshark/wireshark. You're welcome to submit pull requests there.",
       "language": "C",
       "stars": 9834,
       "licence": "GPL-2.0",
@@ -2463,6 +2463,7 @@
     },
     {
       "repo": "OWASP/wstg",
+      "seed": "OWASP/wstg",
       "name": "wstg",
       "owner": "OWASP",
       "category": "reference",
@@ -2471,7 +2472,6 @@
         "appsec"
       ],
       "note": "The Web Security Testing Guide. What to test and how, rather than which tool to run.",
-      "description": "The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.",
       "language": "Python",
       "stars": 9794,
       "licence": "CC-BY-SA-4.0",
@@ -2497,6 +2497,7 @@
     },
     {
       "repo": "anchore/syft",
+      "seed": "anchore/syft",
       "name": "syft",
       "owner": "anchore",
       "category": "sast",
@@ -2506,7 +2507,6 @@
         "grc"
       ],
       "note": "Generates a software bill of materials. Increasingly something you are asked to produce.",
-      "description": "CLI tool and library for generating a Software Bill of Materials from container images and filesystems",
       "language": "Go",
       "stars": 9528,
       "licence": "Apache-2.0",
@@ -2532,6 +2532,7 @@
     },
     {
       "repo": "sensepost/objection",
+      "seed": "sensepost/objection",
       "name": "objection",
       "owner": "sensepost",
       "category": "mobile",
@@ -2540,7 +2541,6 @@
         "red"
       ],
       "note": "Runtime mobile exploration built on frida, with the common bypasses already written.",
-      "description": "📱 objection - runtime mobile exploration",
       "language": "Python",
       "stars": 9369,
       "licence": "GPL-3.0",
@@ -2563,6 +2563,7 @@
     },
     {
       "repo": "falcosecurity/falco",
+      "seed": "falcosecurity/falco",
       "name": "falco",
       "owner": "falcosecurity",
       "category": "runtime",
@@ -2571,7 +2572,6 @@
         "blue"
       ],
       "note": "Runtime detection for containers based on kernel events.",
-      "description": "Cloud Native Runtime Security",
       "language": "C++",
       "stars": 9344,
       "licence": "Apache-2.0",
@@ -2596,6 +2596,7 @@
     },
     {
       "repo": "angr/angr",
+      "seed": "angr/angr",
       "name": "angr",
       "owner": "angr",
       "category": "reverse",
@@ -2604,7 +2605,6 @@
         "research"
       ],
       "note": "Symbolic execution. Solves reversing challenges by asking what input reaches the win branch.",
-      "description": "A powerful and user-friendly binary analysis platform!",
       "language": "Python",
       "stars": 9068,
       "licence": "BSD-2-Clause",
@@ -2622,6 +2622,7 @@
     },
     {
       "repo": "mandiant/flare-vm",
+      "seed": "mandiant/flare-vm",
       "name": "flare-vm",
       "owner": "mandiant",
       "category": "malware",
@@ -2629,7 +2630,6 @@
         "research"
       ],
       "note": "Turns a Windows VM into a malware analysis workstation with one script.",
-      "description": "A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a reverse engineering environment on a VM.",
       "language": "PowerShell",
       "stars": 8999,
       "licence": "Apache-2.0",
@@ -2647,6 +2647,7 @@
     },
     {
       "repo": "bridgecrewio/checkov",
+      "seed": "bridgecrewio/checkov",
       "name": "checkov",
       "owner": "bridgecrewio",
       "category": "posture",
@@ -2655,7 +2656,6 @@
         "appsec"
       ],
       "note": "Policy as code for Terraform, CloudFormation and Kubernetes manifests.",
-      "description": "Prevent cloud misconfigurations and find vulnerabilities during build-time in infrastructure as code, container images and open source packages with Checkov by Bridgecrew.",
       "language": "Python",
       "stars": 8985,
       "licence": "Apache-2.0",
@@ -2683,6 +2683,7 @@
     },
     {
       "repo": "hugsy/gef",
+      "seed": "hugsy/gef",
       "name": "gef",
       "owner": "hugsy",
       "category": "pwn",
@@ -2690,7 +2691,6 @@
         "ctf"
       ],
       "note": "Adds heap inspection, memory maps and pattern search to gdb. Written for exploitation.",
-      "description": "GEF (GDB Enhanced Features) - a modern experience for GDB with advanced debugging capabilities for exploit devs & reverse engineers on Linux",
       "language": "Python",
       "stars": 8343,
       "licence": "MIT",
@@ -2724,6 +2724,7 @@
     },
     {
       "repo": "PyCQA/bandit",
+      "seed": "PyCQA/bandit",
       "name": "bandit",
       "owner": "PyCQA",
       "category": "sast",
@@ -2731,7 +2732,6 @@
         "appsec"
       ],
       "note": "Finds common security problems in Python. Small and quick to adopt.",
-      "description": "Bandit is a tool designed to find common security issues in Python code.",
       "language": "Python",
       "stars": 8251,
       "licence": "Apache-2.0",
@@ -2753,6 +2753,7 @@
     },
     {
       "repo": "aquasecurity/kube-bench",
+      "seed": "aquasecurity/kube-bench",
       "name": "kube-bench",
       "owner": "aquasecurity",
       "category": "posture",
@@ -2761,7 +2762,6 @@
         "grc"
       ],
       "note": "Checks a Kubernetes cluster against the CIS benchmark.",
-      "description": "Checks whether Kubernetes is deployed according to security best practices as defined in the CIS Kubernetes Benchmark",
       "language": "Go",
       "stars": 8174,
       "licence": "Apache-2.0",
@@ -2784,6 +2784,7 @@
     },
     {
       "repo": "greatscottgadgets/hackrf",
+      "seed": "greatscottgadgets/hackrf",
       "name": "hackrf",
       "owner": "greatscottgadgets",
       "category": "radio",
@@ -2791,7 +2792,6 @@
         "hardware"
       ],
       "note": "Host software for a widely used software defined radio. Where radio work usually begins.",
-      "description": "low cost software radio platform",
       "language": "C",
       "stars": 8086,
       "licence": "GPL-2.0",
@@ -2811,6 +2811,7 @@
     },
     {
       "repo": "six2dez/reconftw",
+      "seed": "six2dez/reconftw",
       "name": "reconftw",
       "owner": "six2dez",
       "category": "recon",
@@ -2818,7 +2819,6 @@
         "red"
       ],
       "note": "Chains the recon tools into one pipeline, which is also a good way to learn the order they go in.",
-      "description": "reconFTW is a tool designed to perform automated recon on a target domain by running the best set of tools to perform scanning and finding out vulnerabilities",
       "language": "Shell",
       "stars": 8071,
       "licence": "MIT",
@@ -2852,6 +2852,7 @@
     },
     {
       "repo": "zeek/zeek",
+      "seed": "zeek/zeek",
       "name": "zeek",
       "owner": "zeek",
       "category": "monitor",
@@ -2859,7 +2860,6 @@
         "blue"
       ],
       "note": "Turns traffic into structured logs rather than alerts. Different question, better answers.",
-      "description": "Zeek is a powerful network analysis framework that is much different from the typical IDS you may know.",
       "language": "C++",
       "stars": 7943,
       "licence": "NOASSERTION",
@@ -2882,6 +2882,7 @@
     },
     {
       "repo": "nccgroup/ScoutSuite",
+      "seed": "nccgroup/ScoutSuite",
       "name": "ScoutSuite",
       "owner": "nccgroup",
       "category": "posture",
@@ -2890,7 +2891,6 @@
         "red"
       ],
       "note": "Multi cloud auditing that produces a readable report rather than raw findings.",
-      "description": "Multi-Cloud Security Auditing Tool",
       "language": "Python",
       "stars": 7810,
       "licence": "GPL-2.0",
@@ -2911,6 +2911,7 @@
     },
     {
       "repo": "dependency-check/DependencyCheck",
+      "seed": "dependency-check/DependencyCheck",
       "name": "DependencyCheck",
       "owner": "dependency-check",
       "category": "sast",
@@ -2918,7 +2919,6 @@
         "appsec"
       ],
       "note": "Maps your dependencies to known vulnerabilities. Long established.",
-      "description": "OWASP dependency-check is a software composition analysis utility that detects publicly disclosed vulnerabilities in application dependencies.",
       "language": "Java",
       "stars": 7686,
       "licence": "Apache-2.0",
@@ -2942,6 +2942,7 @@
     },
     {
       "repo": "aircrack-ng/aircrack-ng",
+      "seed": "aircrack-ng/aircrack-ng",
       "name": "aircrack-ng",
       "owner": "aircrack-ng",
       "category": "exploit",
@@ -2949,7 +2950,6 @@
         "red"
       ],
       "note": "Wireless auditing. Still the reference for testing your own network.",
-      "description": "WiFi security auditing tools suite",
       "language": "C",
       "stars": 7603,
       "licence": "GPL-2.0",
@@ -2971,6 +2971,7 @@
     },
     {
       "repo": "RsaCtfTool/RsaCtfTool",
+      "seed": "RsaCtfTool/RsaCtfTool",
       "name": "RsaCtfTool",
       "owner": "RsaCtfTool",
       "category": "stego",
@@ -2978,7 +2979,6 @@
         "ctf"
       ],
       "note": "Tries every known attack against a weak RSA key. Solves most competition crypto.",
-      "description": "RSA attack tool (mainly for ctf) - retrieve private key from weak public key and/or uncipher data",
       "language": "Python",
       "stars": 7112,
       "licence": "MIT",
@@ -2996,6 +2996,7 @@
     },
     {
       "repo": "AFLplusplus/AFLplusplus",
+      "seed": "AFLplusplus/AFLplusplus",
       "name": "AFLplusplus",
       "owner": "AFLplusplus",
       "category": "fuzz",
@@ -3004,7 +3005,6 @@
         "appsec"
       ],
       "note": "The maintained fork of AFL. Where fuzzing usually starts.",
-      "description": "The fuzzer afl++ is afl with community patches, qemu 5.1 upgrade, collision-free coverage, enhanced laf-intel & redqueen, AFLfast++ power schedules, MOpt mutators, unicorn_mode, and a lot more!",
       "language": "C",
       "stars": 6748,
       "licence": "AGPL-3.0",
@@ -3034,6 +3034,7 @@
     },
     {
       "repo": "OISF/suricata",
+      "seed": "OISF/suricata",
       "name": "suricata",
       "owner": "OISF",
       "category": "monitor",
@@ -3041,7 +3042,6 @@
         "blue"
       ],
       "note": "Network intrusion detection and traffic logging.",
-      "description": "Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Security Monitoring engine developed by the OISF and the Suricata community.",
       "language": "C",
       "stars": 6614,
       "licence": "GPL-2.0",
@@ -3067,6 +3067,7 @@
     },
     {
       "repo": "MISP/MISP",
+      "seed": "MISP/MISP",
       "name": "MISP",
       "owner": "MISP",
       "category": "tip",
@@ -3075,7 +3076,6 @@
         "blue"
       ],
       "note": "The threat intelligence sharing platform most communities standardised on.",
-      "description": "MISP (core software) - Open Source Threat Intelligence and Sharing Platform",
       "language": "PHP",
       "stars": 6507,
       "licence": "AGPL-3.0",
@@ -3110,6 +3110,7 @@
     },
     {
       "repo": "crytic/slither",
+      "seed": "crytic/slither",
       "name": "slither",
       "owner": "crytic",
       "category": "sast",
@@ -3118,7 +3119,6 @@
         "research"
       ],
       "note": "Static analysis for Solidity, if your target is a smart contract.",
-      "description": "Static Analyzer for Solidity and Vyper",
       "language": "Python",
       "stars": 6356,
       "licence": "AGPL-3.0",
@@ -3137,6 +3137,7 @@
     },
     {
       "repo": "gnuradio/gnuradio",
+      "seed": "gnuradio/gnuradio",
       "name": "gnuradio",
       "owner": "gnuradio",
       "category": "radio",
@@ -3145,7 +3146,6 @@
         "research"
       ],
       "note": "A signal processing framework for building radio systems in blocks rather than code.",
-      "description": "GNU Radio - the Free and Open Software Radio Ecosystem",
       "language": "C++",
       "stars": 6248,
       "licence": "GPL-3.0",
@@ -3170,6 +3170,7 @@
     },
     {
       "repo": "projectdiscovery/naabu",
+      "seed": "projectdiscovery/naabu",
       "name": "naabu",
       "owner": "projectdiscovery",
       "category": "scan",
@@ -3177,7 +3178,6 @@
         "red"
       ],
       "note": "Fast port scanning designed to feed the rest of the pipeline.",
-      "description": "A fast port scanner written in go with a focus on reliability and simplicity. Designed to be used in combination with other tools for attack surface discovery in bug bounties and pentests",
       "language": "Go",
       "stars": 6232,
       "licence": "MIT",
@@ -3198,6 +3198,7 @@
     },
     {
       "repo": "mandiant/capa",
+      "seed": "mandiant/capa",
       "name": "capa",
       "owner": "mandiant",
       "category": "malware",
@@ -3206,7 +3207,6 @@
         "blue"
       ],
       "note": "Describes what a binary does in terms of capabilities rather than bytes.",
-      "description": "The FLARE team's open-source tool to identify capabilities in executable files.",
       "language": "Python",
       "stars": 6173,
       "licence": "Apache-2.0",
@@ -3226,6 +3226,7 @@
     },
     {
       "repo": "RfidResearchGroup/proxmark3",
+      "seed": "RfidResearchGroup/proxmark3",
       "name": "proxmark3",
       "owner": "RfidResearchGroup",
       "category": "firmware",
@@ -3234,7 +3235,6 @@
         "red"
       ],
       "note": "The reference toolkit for reading, analysing and testing contactless cards.",
-      "description": "Iceman Fork - Proxmark3",
       "language": "C",
       "stars": 6029,
       "licence": "GPL-3.0",
@@ -3269,6 +3269,7 @@
     },
     {
       "repo": "Pennyw0rth/NetExec",
+      "seed": "Pennyw0rth/NetExec",
       "name": "NetExec",
       "owner": "Pennyw0rth",
       "category": "postex",
@@ -3276,7 +3277,6 @@
         "red"
       ],
       "note": "Network execution across SMB, WinRM and more. The successor to CrackMapExec.",
-      "description": "The Network Execution Tool",
       "language": "Python",
       "stars": 5845,
       "licence": "BSD-2-Clause",
@@ -3306,6 +3306,7 @@
     },
     {
       "repo": "rapid7/metasploitable3",
+      "seed": "rapid7/metasploitable3",
       "name": "metasploitable3",
       "owner": "rapid7",
       "category": "practice",
@@ -3314,7 +3315,6 @@
         "red"
       ],
       "note": "A whole vulnerable machine rather than one app, for practising the full path in.",
-      "description": "Metasploitable3 is a VM that is built from the ground up with a large amount of security vulnerabilities.",
       "language": "HTML",
       "stars": 5695,
       "licence": "NOASSERTION",
@@ -3328,6 +3328,7 @@
     },
     {
       "repo": "dev-sec/ansible-collection-hardening",
+      "seed": "dev-sec/ansible-collection-hardening",
       "name": "ansible-collection-hardening",
       "owner": "dev-sec",
       "category": "hardening",
@@ -3336,7 +3337,6 @@
         "blue"
       ],
       "note": "Hardening roles you can apply rather than a checklist you have to implement.",
-      "description": "This Ansible collection provides battle tested hardening for Linux, SSH, nginx, MySQL",
       "language": "Jinja",
       "stars": 5466,
       "licence": "Apache-2.0",
@@ -3367,6 +3367,7 @@
     },
     {
       "repo": "BC-SECURITY/Empire",
+      "seed": "BC-SECURITY/Empire",
       "name": "Empire",
       "owner": "BC-SECURITY",
       "category": "postex",
@@ -3374,7 +3375,6 @@
         "red"
       ],
       "note": "Post exploitation and command framework, useful for understanding how implants work.",
-      "description": "Empire is a post-exploitation and adversary emulation framework that is used to aid Red Teams and Penetration Testers.",
       "language": "PowerShell",
       "stars": 5270,
       "licence": "BSD-3-Clause",
@@ -3393,6 +3393,7 @@
     },
     {
       "repo": "tenable/terrascan",
+      "seed": "tenable/terrascan",
       "name": "terrascan",
       "owner": "tenable",
       "category": "posture",
@@ -3400,7 +3401,6 @@
         "cloud"
       ],
       "note": "Detects compliance and security violations in infrastructure as code.",
-      "description": "Detect compliance and security violations across Infrastructure as Code to mitigate risk before provisioning cloud native infrastructure.",
       "language": "Go",
       "stars": 5212,
       "licence": "Apache-2.0",
@@ -3435,6 +3435,7 @@
     },
     {
       "repo": "google/grr",
+      "seed": "google/grr",
       "name": "grr",
       "owner": "google",
       "category": "ir",
@@ -3442,7 +3443,6 @@
         "blue"
       ],
       "note": "Remote live forensics across a fleet, from Google.",
-      "description": "GRR Rapid Response: remote live forensics for incident response",
       "language": "Python",
       "stars": 5090,
       "licence": "Apache-2.0",
@@ -3456,6 +3456,7 @@
     },
     {
       "repo": "aquasecurity/kube-hunter",
+      "seed": "aquasecurity/kube-hunter",
       "name": "kube-hunter",
       "owner": "aquasecurity",
       "category": "scan",
@@ -3464,7 +3465,6 @@
         "red"
       ],
       "note": "Hunts for weaknesses in a Kubernetes cluster from inside or outside.",
-      "description": "Hunt for security weaknesses in Kubernetes clusters",
       "language": "Python",
       "stars": 5084,
       "licence": "Apache-2.0",
@@ -3482,6 +3482,7 @@
     },
     {
       "repo": "Security-Onion-Solutions/securityonion",
+      "seed": "Security-Onion-Solutions/securityonion",
       "name": "securityonion",
       "owner": "Security-Onion-Solutions",
       "category": "monitor",
@@ -3489,7 +3490,6 @@
         "blue"
       ],
       "note": "A whole monitoring distribution. The fastest way to a working lab SOC.",
-      "description": "Security Onion is a free and open platform for threat hunting, enterprise security monitoring, and log management. It includes our own interfaces for alerting, dashboards, hunting, PCAP, detections, and case management. It also includes other tools such as osquery, CyberChef, Elasticsearch, Logstash, Kibana, Suricata, and Zeek.",
       "language": "Shell",
       "stars": 4871,
       "licence": "NOASSERTION",
@@ -3514,6 +3514,7 @@
     },
     {
       "repo": "Yelp/detect-secrets",
+      "seed": "Yelp/detect-secrets",
       "name": "detect-secrets",
       "owner": "Yelp",
       "category": "secrets",
@@ -3521,7 +3522,6 @@
         "appsec"
       ],
       "note": "Built to keep new secrets out rather than to find old ones.",
-      "description": "An enterprise friendly way of detecting and preventing secrets in code.",
       "language": "Python",
       "stars": 4632,
       "licence": "Apache-2.0",
@@ -3535,6 +3535,7 @@
     },
     {
       "repo": "JonathanSalwan/ROPgadget",
+      "seed": "JonathanSalwan/ROPgadget",
       "name": "ROPgadget",
       "owner": "JonathanSalwan",
       "category": "pwn",
@@ -3542,7 +3543,6 @@
         "ctf"
       ],
       "note": "Finds gadgets in a binary so you can build a return oriented chain.",
-      "description": "This tool lets you search your gadgets on your binaries to facilitate your ROP exploitation. ROPgadget supports ELF, PE and Mach-O format on x86, x64, ARM, ARM64, PowerPC, SPARC, MIPS, RISC-V 64, and RISC-V Compressed architectures.",
       "language": "Python",
       "stars": 4476,
       "licence": "NOASSERTION",
@@ -3562,6 +3562,7 @@
     },
     {
       "repo": "volatilityfoundation/volatility3",
+      "seed": "volatilityfoundation/volatility3",
       "name": "volatility3",
       "owner": "volatilityfoundation",
       "category": "forensics",
@@ -3570,7 +3571,6 @@
         "blue"
       ],
       "note": "Memory forensics. Pulls processes, connections and injected code from a memory image.",
-      "description": "Volatility 3.0 development",
       "language": "Python",
       "stars": 4376,
       "licence": "NOASSERTION",
@@ -3594,6 +3594,7 @@
     },
     {
       "repo": "Velocidex/velociraptor",
+      "seed": "Velocidex/velociraptor",
       "name": "velociraptor",
       "owner": "Velocidex",
       "category": "ir",
@@ -3601,7 +3602,6 @@
         "blue"
       ],
       "note": "Endpoint visibility and hunting at scale, with its own query language.",
-      "description": "Digging Deeper....",
       "language": "Go",
       "stars": 4237,
       "licence": "NOASSERTION",
@@ -3623,6 +3623,7 @@
     },
     {
       "repo": "TheHive-Project/TheHive",
+      "seed": "TheHive-Project/TheHive",
       "name": "TheHive",
       "owner": "TheHive-Project",
       "category": "ir",
@@ -3630,8 +3631,7 @@
         "blue",
         "intel"
       ],
-      "note": "Case management for incident response. This is the last open version, kept because it still runs.",
-      "description": "TheHive is a Collaborative Case Management Platform, now distributed as a commercial version",
+      "note": "Case management for incident response. This is the last free version, kept because it still runs.",
       "language": "Scala",
       "stars": 3949,
       "licence": "AGPL-3.0",
@@ -3664,6 +3664,7 @@
     },
     {
       "repo": "WithSecureLabs/chainsaw",
+      "seed": "WithSecureLabs/chainsaw",
       "name": "chainsaw",
       "owner": "WithSecureLabs",
       "category": "ir",
@@ -3671,7 +3672,6 @@
         "blue"
       ],
       "note": "Hunts through Windows event logs with Sigma rules. Pairs well with hayabusa.",
-      "description": "Rapidly Search and Hunt through Windows Forensic Artefacts",
       "language": "Rust",
       "stars": 3655,
       "licence": "GPL-3.0",
@@ -3699,6 +3699,7 @@
     },
     {
       "repo": "kevoreilly/CAPEv2",
+      "seed": "kevoreilly/CAPEv2",
       "name": "CAPEv2",
       "owner": "kevoreilly",
       "category": "malware",
@@ -3706,7 +3707,6 @@
         "research"
       ],
       "note": "Sandbox built for extracting configuration and unpacking payloads.",
-      "description": "Malware Configuration And Payload Extraction",
       "language": "Python",
       "stars": 3473,
       "licence": "NOASSERTION",
@@ -3730,6 +3730,7 @@
     },
     {
       "repo": "SpecterOps/BloodHound",
+      "seed": "SpecterOps/BloodHound",
       "name": "BloodHound",
       "owner": "SpecterOps",
       "category": "postex",
@@ -3738,7 +3739,6 @@
         "blue"
       ],
       "note": "Maps Active Directory as a graph and finds the path to domain admin.",
-      "description": "Six Degrees of Domain Admin",
       "language": "Go",
       "stars": 3385,
       "licence": "Apache-2.0",
@@ -3752,6 +3752,7 @@
     },
     {
       "repo": "Yamato-Security/hayabusa",
+      "seed": "Yamato-Security/hayabusa",
       "name": "hayabusa",
       "owner": "Yamato-Security",
       "category": "ir",
@@ -3759,7 +3760,6 @@
         "blue"
       ],
       "note": "Fast Windows event log triage with a built in rule set. Answers what happened, quickly.",
-      "description": "Hayabusa (隼) is a sigma-based threat hunting and fast forensics timeline generator for Windows event logs.",
       "language": "Rust",
       "stars": 3335,
       "licence": "AGPL-3.0",
@@ -3794,6 +3794,7 @@
     },
     {
       "repo": "sleuthkit/autopsy",
+      "seed": "sleuthkit/autopsy",
       "name": "autopsy",
       "owner": "sleuthkit",
       "category": "forensics",
@@ -3802,7 +3803,6 @@
         "blue"
       ],
       "note": "Disk forensics with a graphical interface, built on The Sleuth Kit.",
-      "description": "Autopsy® is a digital forensics platform and graphical interface to The Sleuth Kit® and other digital forensics tools. It can be used by law enforcement, military, and corporate examiners to investigate what happened on a computer. You can even use it to recover photos from your camera's memory card.",
       "language": "Java",
       "stars": 3312,
       "licence": "",
@@ -3819,6 +3819,7 @@
     },
     {
       "repo": "ComplianceAsCode/content",
+      "seed": "ComplianceAsCode/content",
       "name": "content",
       "owner": "ComplianceAsCode",
       "category": "framework",
@@ -3826,7 +3827,6 @@
         "grc"
       ],
       "note": "Hardening content and profiles for many baselines, including CIS and STIG.",
-      "description": "Security automation content in SCAP, Bash, Ansible, and other formats",
       "language": "Shell",
       "stars": 2802,
       "licence": "NOASSERTION",
@@ -3861,6 +3861,7 @@
     },
     {
       "repo": "pymodbus-dev/pymodbus",
+      "seed": "pymodbus-dev/pymodbus",
       "name": "pymodbus",
       "owner": "pymodbus-dev",
       "category": "ics",
@@ -3869,7 +3870,6 @@
         "red"
       ],
       "note": "A Modbus implementation in Python. How you talk to industrial equipment when testing your own.",
-      "description": "A full modbus protocol written in python",
       "language": "Python",
       "stars": 2764,
       "licence": "NOASSERTION",
@@ -3893,14 +3893,14 @@
     },
     {
       "repo": "elastic/detection-rules",
+      "seed": "elastic/detection-rules",
       "name": "detection-rules",
       "owner": "elastic",
       "category": "detect",
       "roles": [
         "blue"
       ],
-      "note": "Elastic's production detection rules, in the open. Read them for how a real rule is built.",
-      "description": "",
+      "note": "The detection rules Elastic runs in production. Read them for how a real rule is built.",
       "language": "Python",
       "stars": 2698,
       "licence": "NOASSERTION",
@@ -3917,6 +3917,7 @@
     },
     {
       "repo": "DominicBreuker/stego-toolkit",
+      "seed": "DominicBreuker/stego-toolkit",
       "name": "stego-toolkit",
       "owner": "DominicBreuker",
       "category": "stego",
@@ -3924,7 +3925,6 @@
         "ctf"
       ],
       "note": "A container with the stego tools already installed, so you can stop hunting for them.",
-      "description": "Collection of steganography tools - helps with CTF challenges",
       "language": "Shell",
       "stars": 2689,
       "licence": "",
@@ -3942,6 +3942,7 @@
     },
     {
       "repo": "mitre-attack/attack-navigator",
+      "seed": "mitre-attack/attack-navigator",
       "name": "attack-navigator",
       "owner": "mitre-attack",
       "category": "detect",
@@ -3950,7 +3951,6 @@
         "grc"
       ],
       "note": "Layers your coverage over the ATT&CK matrix. The standard way to show gaps.",
-      "description": "Web app that provides basic navigation and annotation of ATT&CK matrices",
       "language": "TypeScript",
       "stars": 2454,
       "licence": "Apache-2.0",
@@ -3970,14 +3970,14 @@
     },
     {
       "repo": "log2timeline/plaso",
+      "seed": "log2timeline/plaso",
       "name": "plaso",
       "owner": "log2timeline",
       "category": "forensics",
       "roles": [
         "blue"
       ],
-      "note": "Builds a super timeline from every artefact on a disk. Slow, thorough, invaluable.",
-      "description": "Super timeline all the things",
+      "note": "Builds one timeline from every trace on a disk. Slow and thorough.",
       "language": "Python",
       "stars": 2148,
       "licence": "Apache-2.0",
@@ -3995,14 +3995,14 @@
     },
     {
       "repo": "sashs/Ropper",
+      "seed": "sashs/Ropper",
       "name": "Ropper",
       "owner": "sashs",
       "category": "pwn",
       "roles": [
         "ctf"
       ],
-      "note": "Gadget search with a different interface and useful binary information.",
-      "description": "Display information about files in different file formats and find gadgets to build rop chains for different architectures (x86/x86_64, ARM/ARM64, MIPS, PowerPC, SPARC64). For disassembly ropper uses the awesome Capstone Framework.",
+      "note": "Searches a binary for gadgets and shows useful information about the file.",
       "language": "Python",
       "stars": 2147,
       "licence": "BSD-3-Clause",
@@ -4023,6 +4023,7 @@
     },
     {
       "repo": "mitre/cti",
+      "seed": "mitre/cti",
       "name": "cti",
       "owner": "mitre",
       "category": "tip",
@@ -4031,7 +4032,6 @@
         "blue"
       ],
       "note": "ATT&CK itself in STIX form, so you can build against it rather than read it.",
-      "description": "Cyber Threat Intelligence Repository expressed in STIX 2.0",
       "language": "",
       "stars": 2137,
       "licence": "NOASSERTION",
@@ -4050,6 +4050,7 @@
     },
     {
       "repo": "ITI/ICS-Security-Tools",
+      "seed": "ITI/ICS-Security-Tools",
       "name": "ICS-Security-Tools",
       "owner": "ITI",
       "category": "reference",
@@ -4058,7 +4059,6 @@
         "start"
       ],
       "note": "Protocol references, sample captures and tooling collected for control system work.",
-      "description": "Tools, tips, tricks, and more for exploring ICS Security.",
       "language": "HTML",
       "stars": 2033,
       "licence": "CC-BY-4.0",
@@ -4086,6 +4086,7 @@
     },
     {
       "repo": "OpenSCAP/openscap",
+      "seed": "OpenSCAP/openscap",
       "name": "openscap",
       "owner": "OpenSCAP",
       "category": "framework",
@@ -4093,7 +4094,6 @@
         "grc"
       ],
       "note": "The scanner that consumes SCAP content and produces audit ready reports.",
-      "description": "NIST Certified SCAP 1.2 toolkit",
       "language": "XSLT",
       "stars": 1814,
       "licence": "LGPL-2.1",
@@ -4116,6 +4116,7 @@
     },
     {
       "repo": "mushorg/conpot",
+      "seed": "mushorg/conpot",
       "name": "conpot",
       "owner": "mushorg",
       "category": "ics",
@@ -4124,7 +4125,6 @@
         "blue"
       ],
       "note": "An ICS honeypot that speaks industrial protocols. The safest way to see what scans your plant.",
-      "description": "ICS/SCADA honeypot",
       "language": "Python",
       "stars": 1518,
       "licence": "GPL-2.0",
@@ -4145,6 +4145,7 @@
     },
     {
       "repo": "usnistgov/OSCAL",
+      "seed": "usnistgov/OSCAL",
       "name": "OSCAL",
       "owner": "usnistgov",
       "category": "framework",
@@ -4152,7 +4153,6 @@
         "grc"
       ],
       "note": "A machine readable format for control catalogues and assessment results.",
-      "description": "Open Security Controls Assessment Language (OSCAL)",
       "language": "XSLT",
       "stars": 950,
       "licence": "NOASSERTION",
@@ -4178,6 +4178,7 @@
     },
     {
       "repo": "Autonomy-Logic/openplc-runtime",
+      "seed": "Autonomy-Logic/openplc-runtime",
       "name": "openplc-runtime",
       "owner": "Autonomy-Logic",
       "category": "ics",
@@ -4186,7 +4187,6 @@
         "start"
       ],
       "note": "A real programmable logic controller you can run on a spare machine. Build a lab without buying hardware.",
-      "description": "OpenPLC Runtime v4 designed to run programs built on OpenPLC Editor v4",
       "language": "Python",
       "stars": 339,
       "licence": "MIT",
@@ -4200,6 +4200,7 @@
     },
     {
       "repo": "Fortiphyd/GRFICSv3",
+      "seed": "Fortiphyd/GRFICSv3",
       "name": "GRFICSv3",
       "owner": "Fortiphyd",
       "category": "ics",
@@ -4208,7 +4209,6 @@
         "start"
       ],
       "note": "A simulated chemical plant with a real control network, so you can attack process control safely.",
-      "description": "GRFICSv3 is a FREE and open source OT security lab with realistic networking and a 3D process simulation for training and learning ICS security",
       "language": "C++",
       "stars": 229,
       "licence": "GPL-3.0",
@@ -4233,14 +4233,14 @@
     },
     {
       "repo": "SiteQ8/Kuwait-NBCC",
+      "seed": "SiteQ8/Kuwait-NBCC",
       "name": "Kuwait-NBCC",
       "owner": "SiteQ8",
       "category": "framework",
       "roles": [
         "grc"
       ],
-      "note": "The Kuwait national baseline, all 44 controls with checks and evidence, bilingual.",
-      "description": "Understand, assess and evidence compliance with the Kuwait National Basic Cybersecurity Controls (NBCC), Annex 1 to NCSC Decision No. 2 of 2026. 44 controls, 329 checks, due 5 October 2027.",
+      "note": "Kuwait's National Basic Cybersecurity Controls, all 44 with checks and evidence, in Arabic and English.",
       "language": "JavaScript",
       "stars": 0,
       "licence": "MIT",
@@ -4267,6 +4267,7 @@
     },
     {
       "repo": "SiteQ8/miftah",
+      "seed": "SiteQ8/miftah",
       "name": "miftah",
       "owner": "SiteQ8",
       "category": "framework",
@@ -4275,7 +4276,6 @@
         "research"
       ],
       "note": "Cryptographic inventory and post quantum readiness, producing a CBOM.",
-      "description": "Cryptographic inventory and post quantum readiness. Scans code, certificates and live endpoints, writes a CycloneDX 1.6 CBOM, and scores exposure with Mosca inequality. Zero dependencies.",
       "language": "JavaScript",
       "stars": 0,
       "licence": "MIT",
@@ -4340,7 +4340,7 @@
         "start",
         "appsec"
       ],
-      "note": "The Web Security Academy. Free, thorough, and the best web application training that exists.",
+      "note": "The Web Security Academy. Free, thorough, and among the best training there is for web applications.",
       "state": "ok",
       "status": 200,
       "host": "portswigger.net"
@@ -4515,7 +4515,7 @@
         "intel",
         "grc"
       ],
-      "note": "The catalogue of adversary techniques that almost everything else maps to. Learn its structure.",
+      "note": "The index of attacker techniques that almost everything else maps to. Learn its structure.",
       "state": "ok",
       "status": 200,
       "host": "attack.mitre.org"
@@ -4591,7 +4591,7 @@
         "appsec",
         "start"
       ],
-      "note": "The open application security community. Most of the guides you will read start here.",
+      "note": "The application security community. Most of the guides you will read start here.",
       "state": "ok",
       "status": 200,
       "host": "owasp.org"
@@ -4617,7 +4617,7 @@
         "red",
         "blue"
       ],
-      "note": "The Windows equivalent, listing signed binaries that attackers live off.",
+      "note": "Signed Windows programs that attackers use in place of their own tools.",
       "state": "ok",
       "status": 200,
       "host": "lolbas-project.github.io"
@@ -4781,7 +4781,7 @@
         "intel",
         "red"
       ],
-      "note": "The other internet wide scan index. Worth checking both, they disagree usefully.",
+      "note": "An index of devices on the internet. Compare it with another, because each finds what the other misses.",
       "state": "blocked",
       "status": 403,
       "host": "search.censys.io"
@@ -5110,7 +5110,7 @@
         "grc",
         "research"
       ],
-      "note": "Kuwait's regulatory instruments published as open data, with crosswalks and research notes.",
+      "note": "Kuwait's cybersecurity controls published as data, with crosswalks and research notes.",
       "state": "ok",
       "status": 200,
       "host": "siteq8.github.io"

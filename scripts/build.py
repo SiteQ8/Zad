@@ -1,18 +1,17 @@
 #!/usr/bin/env python3
-"""Resolve every catalogue entry against GitHub and record what is actually true.
+"""Look up every entry on GitHub or on the web and record its present state.
 
-A curated list is only worth reading if its entries are alive. This build asks
-GitHub about each repository and records stars, licence, language, archive
-status and the date of the last push, then classifies maintenance from the last
-push rather than from the compiler's impression.
+For a repository that is its stars, licence, language, archive status and the
+date of the last push, and the state shown on the page comes from that date. A
+renamed repository is followed to its new name.
 
-An entry that cannot be resolved is not published. A renamed repository is
-followed and the new name recorded, so the catalogue corrects itself rather than
-rotting.
+What cannot be found is left off the page. A project that has stopped is taken
+out of the advice for its path. Both are named in the log of the run, so one dead
+link does not hold back the rest of the page.
 
 Usage:
     GITHUB_TOKEN=... python3 scripts/build.py
-    GITHUB_TOKEN=... python3 scripts/build.py --strict   fail on any unresolved entry
+    GITHUB_TOKEN=... python3 scripts/build.py --strict   stop at the first of these instead
 """
 
 import json
@@ -40,15 +39,6 @@ ACTIVE_DAYS = 180
 SLOW_DAYS = 730
 
 
-DASHES = {0x2012: "-", 0x2013: "-", 0x2014: "-", 0x2015: "-"}
-
-
-def clean(text):
-    """Upstream descriptions carry Unicode dashes. Normalise at ingest so they
-    cannot reach the published page."""
-    return (text or "").translate(DASHES).strip()
-
-
 def api(path):
     req = urllib.request.Request(
         f"https://api.github.com{path}",
@@ -73,6 +63,13 @@ def upkeep(pushed_at, archived):
     return "dormant"
 
 
+def report(part, faults, strict):
+    for f in faults:
+        print(f"::warning::{part}: {f}")
+    if faults and strict:
+        sys.exit(1)
+
+
 def main():
     strict = "--strict" in sys.argv
     entries, failed, renamed = [], [], []
@@ -92,12 +89,12 @@ def main():
 
         entries.append({
             "repo": actual,
+            "seed": repo,
             "name": data["name"],
             "owner": data["owner"]["login"],
             "category": cat,
             "roles": roles,
             "note": note,
-            "description": clean(data["description"]),
             "language": data["language"] or "",
             "stars": data["stargazers_count"],
             "licence": ((data.get("license") or {}).get("spdx_id") or "")
@@ -158,15 +155,9 @@ def main():
         st[s["state"]] = st.get(s["state"], 0) + 1
     print(f"web: {len(sites)} live, {len(site_faults)} failed, states {st}")
 
-    # Essentials are advice, so they get the same treatment as the starting path:
-    # they must exist, and they must not point at anything that has stopped.
-    # Index by both the canonical name and the name written in the seed, so a
-    # rename upstream cannot silently break a curated recommendation.
-    tools_by = {e["repo"].lower(): e for e in entries}
-    for old, new in renamed:
-        hit = [e for e in entries if e["repo"] == new]
-        if hit:
-            tools_by[old.lower()] = hit[0]
+    # The advice of each path names tools by the name in the seed, and a project
+    # that has stopped is taken out of it.
+    tools_by = {e["seed"].lower(): e for e in entries}
     sites_by = {s["requested"].lower(): s for s in sites}
     ess, ess_faults = {}, []
     for rid, picks in ESSENTIALS.items():
@@ -180,6 +171,7 @@ def main():
                 hit = tools_by[key]
                 if hit["upkeep"] in ("archived", "dormant"):
                     ess_faults.append(f"{rid}: {hit['repo']} is {hit['upkeep']}")
+                    continue
                 if rid not in hit["roles"]:
                     ess_faults.append(f"{rid}: {hit['repo']} is not tagged with this role")
                 resolved.append({"kind": "repo", "id": hit["repo"]})
@@ -194,35 +186,28 @@ def main():
     missing = [r[0] for r in ROLES if r[0] not in ess]
     for m in missing:
         ess_faults.append(f"role {m} has no essentials")
-    if ess_faults:
-        print("\nEssentials check failed:", *ess_faults, sep="\n  ", file=sys.stderr)
-        sys.exit(1)
+    report("advice", ess_faults, strict)
 
     counts = {}
     for e in entries:
         counts[e["upkeep"]] = counts.get(e["upkeep"], 0) + 1
 
 
-    # The starting path is advice, so it must not send a beginner at something
-    # that has stopped. An unresolved or archived step fails the build.
-    have = {e["repo"]: e for e in entries}
-    lower = {k.lower(): v for k, v in have.items()}
+    # The starting route must not send a beginner to something that has stopped.
     path_faults, paths = [], []
     for en, ar, enD, arD, steps in PATHS:
         resolved = []
         for step in steps:
-            hit = lower.get(step.lower())
+            hit = tools_by.get(step.lower())
             if hit is None:
                 path_faults.append(f"path step {step} is not in the catalogue")
                 continue
             if hit["upkeep"] in ("archived", "dormant"):
-                path_faults.append(
-                    f"path step {hit['repo']} is {hit['upkeep']}, the starting path must not recommend it")
+                path_faults.append(f"path step {hit['repo']} is {hit['upkeep']}")
+                continue
             resolved.append(hit["repo"])
         paths.append({"en": en, "ar": ar, "enD": enD, "arD": arD, "steps": resolved})
-    if path_faults:
-        print("\nStarting path check failed:", *path_faults, sep="\n  ", file=sys.stderr)
-        sys.exit(1)
+    report("starting route", path_faults, strict)
 
     catalog = {
         "generated": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
