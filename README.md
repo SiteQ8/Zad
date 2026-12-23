@@ -1,19 +1,14 @@
-<!-- logo -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="about/logo-dark.svg">
-    <img src="about/logo.svg" height="84" alt="Zad">
-  </picture>
-</p>
-<!-- /logo -->
+# <img src="about/mark.svg" width="36" height="36" alt="" align="center"> Zad
 
-# Zad
+<!-- film -->
+![Ten seconds of Zad: a reader picks the path for beginners and gets five places and tools to start with, then five steps in order with what each of them needs, then every tool on the path and when it was last changed](about/flow.gif)
+
+Say what you want to do or learn, and start from there.
+
+**[Open it](https://siteq8.github.io/Zad/)** | [How it works](https://siteq8.github.io/Zad/about/) | [بالعربية](#زاد-بالعربية)
+<!-- /film -->
 
 An index of cybersecurity tools and places to learn, arranged by what you came to do instead of by the alphabet. Pick one of twelve paths, from starting out to governance or hardware, and you get a short list to begin with and the rest of its tools below. The page works in English and Arabic.
-
-Open it at [siteq8.github.io/Zad](https://siteq8.github.io/Zad/).
-
-![The twelve paths on the Zad page](about/shot-en.webp)
 
 The path for beginners also has an order to work in, because the hardest part of starting is knowing what to do second.
 
@@ -53,6 +48,14 @@ Add a tool to `data/seed.py` or a site to `data/web.py`, and its Arabic note to 
 
 ## زاد بالعربية
 
+<!-- film-ar -->
+![عشر ثوان من زاد: يختار القارئ مسار البداية فتظهر له خمسة أماكن وأدوات يبدأ بها، ثم خمس خطوات مرتبة لكل منها ما يلزمها، ثم كل أدوات المسار ومتى عدلت كل منها آخر مرة](about/flow-ar.gif)
+
+ما الذي تريد أن تفعله أو تتعلمه؟ ابدأ من هنا.
+
+**[افتحها](https://siteq8.github.io/Zad/)** | [شرحها](https://siteq8.github.io/Zad/about/ar/)
+<!-- /film-ar -->
+
 فهرس لأدوات الأمن السيبراني ومواقع تعلمه مرتب بحسب ما جئت لأجله، تختار فيه واحدا من اثني عشر مسارا فتظهر لك قائمة قصيرة تبدأ بها، وتحتها بقية أدوات المسار، ومسار البداية وحده فيه خطوات مرتبة لأن أصعب ما في البداية أن تعرف الخطوة الثانية.
 
 يبحث البرنامج كل يوم أحد عن المستودعات على GitHub ويفتح المواقع، ثم ينشر الصفحة من جديد، فيعرف حال كل مشروع من تاريخ آخر تعديل فيه:
@@ -71,43 +74,25 @@ Add a tool to `data/seed.py` or a site to `data/web.py`, and its Arabic note to 
 </div>
 
 <!-- about -->
-## The author and the book
+## In my textbook
 
-<a href="https://cyberingulf.3li.info/"><img src="about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
+<a href="https://cyberingulf.3li.info/"><img src="about/books-en.webp" width="280" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-Zad is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
+The home lab and the places to practise in the chapter on people, culture and workforce of my textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/), come from the path for beginners. What the Sunday check finds to have stopped does not stay in its advice.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The weekly check shows which projects and sites have stopped, so none of them stays in the book’s advice on home labs and practice. It adds:
-
-- Tools for testing applications and their libraries (chapter 9, Application Security and Open Banking)
-- Detection and forensics tools that are still maintained (chapter 19, Security Operations, Threat Intelligence and Incident Response)
-- The tools of a first home lab, in the order to take them up (chapter 21, People, Culture and Workforce)
-- Practice sites and competitions where a reader can try attack and defence lawfully (chapter 21, People, Culture and Workforce)
-
-The [About page](https://siteq8.github.io/Zad/about/) shows where each of these lands in the book.
+Zad is the work of [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. [My other tools](https://github.3li.info/)
 
 <br clear="both">
 
 <div dir="rtl">
 
-## عن الأداة والكتاب
+## في كتابي
 
-<a href="https://gulfcyber.3li.info/"><img src="about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+<a href="https://gulfcyber.3li.info/"><img src="about/books-ar.webp" width="280" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-زاد فهرس لأدوات الأمن السيبراني ومواقع تعلمه مرتب بحسب ما جئت لأجله، لمن يبدأ في المجال ولمن يبحث عن أداة بعينها.
+من مسار البداية جاءت أدوات المختبر المنزلي وأماكن التدرب في فصل المسيرة المهنية من كتابي [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/)، وما يكشف فحص الأحد أنه توقف لا يبقى في نصائح الفصل.
 
-الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
-
-تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
-
-يكشف الفحص الأسبوعي ما توقف من المشاريع والمواقع، فلا يبقى شيء منه في نصائح الكتاب عن المختبر المنزلي وأماكن التدرب.
-
-- أدوات فحص التطبيقات ومكتباتها (الفصل 9، أمن التطبيقات والتطوير الآمن)
-- أدوات الكشف والتحقيق التي ما زال أصحابها يطورونها (الفصل 15، الاستجابة للحوادث والتحقيق الرقمي)
-- أدوات المختبر المنزلي وبأيها تبدأ (الفصل 19، المسيرة المهنية في أمن المعلومات)
-- أماكن التدرب والمسابقات التي يجرب فيها القارئ الهجوم والدفاع دون مخالفة القانون (الفصل 19، المسيرة المهنية في أمن المعلومات)
-
-في [صفحة عن الأداة](https://siteq8.github.io/Zad/about/ar/) موضع كل إضافة من فصول الكتاب.
+زاد من عمل [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت، و[هذه بقية أدواتي](https://github.3li.info/ar/).
 
 <br clear="both">
 

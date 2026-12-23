@@ -12,131 +12,131 @@
 <meta property="og:title" content="Zad | Security tools and places to learn">
 <meta property="og:description" content="Security tools and places to learn, arranged by what you came to do, with every link checked.">
 <meta property="og:url" content="https://siteq8.github.io/Zad/">
-<meta property="og:image" content="https://siteq8.github.io/Zad/about/share.jpg">
+<meta property="og:image" content="https://siteq8.github.io/Zad/about/share-en.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-@font-face{font-family:Alexandria;font-weight:400;font-display:swap;src:url(about/fonts/alexandria-arabic-400.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
-@font-face{font-family:Alexandria;font-weight:600;font-display:swap;src:url(about/fonts/alexandria-arabic-600.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
-@font-face{font-family:Alexandria;font-weight:400;font-display:swap;src:url(about/fonts/alexandria-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
-@font-face{font-family:Alexandria;font-weight:600;font-display:swap;src:url(about/fonts/alexandria-latin-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
-/* A field cuts the letters that hang below its line, so there the same font gets a deeper line. */
-@font-face{font-family:"Alexandria field";font-weight:400;font-display:swap;ascent-override:130%;descent-override:58%;src:url(about/fonts/alexandria-arabic-400.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
-@font-face{font-family:"Alexandria field";font-weight:400;font-display:swap;ascent-override:130%;descent-override:58%;src:url(about/fonts/alexandria-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:"Almarai";font-style:normal;font-weight:400;font-display:swap;src:url("about/fonts/almarai-arabic-400-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Almarai";font-style:normal;font-weight:700;font-display:swap;src:url("about/fonts/almarai-arabic-700-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Libre Franklin";font-style:normal;font-weight:400;font-display:swap;src:url("about/fonts/libre-franklin-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Libre Franklin";font-style:normal;font-weight:600;font-display:swap;src:url("about/fonts/libre-franklin-latin-600-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+/* White, hairlines and one blue, the same as the page about Zad. The twelve paths are a table with a count, and what is taken in order carries a number. */
 :root{
-  --bg:#fcf5e8; --band:#4a2f16; --band-soft:#dcc6a6; --band-line:#6d4b2b;
-  --ink:#2e1d0f; --soft:#6a5340; --line:#e4d4b9; --edge:#b69a75;
-  --link:#8a4a0c; --amber:#f1b24a; --field:#fffdf8; --stop:#a1331b;
-  --font:Alexandria,system-ui,sans-serif;
-  --gap:clamp(18px,4vw,40px);
+  color-scheme:light;
+  --bg:#ffffff; --ink:#10161c; --soft:#47535f; --line:#d7dde3; --edge:#84919d; --fill:#f2f5f7;
+  --accent:#1d5aa0; --stop:#a8241b;
+  --font:"Libre Franklin","Almarai",system-ui,sans-serif;
+  --gap:clamp(18px,4vw,48px);
 }
 *{box-sizing:border-box}
 html,body{overflow-x:clip}
-html{background:var(--bg);-webkit-text-size-adjust:100%}
-body{display:flex;flex-direction:column;min-height:100svh;margin:0;color:var(--ink);font:400 1rem/1.65 var(--font);font-variant-numeric:tabular-nums}
+html{background:var(--bg);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{display:flex;flex-direction:column;min-height:100svh;margin:0;color:var(--ink);font:400 1.0625rem/1.55 var(--font);font-variant-numeric:tabular-nums}
 main{flex:1 0 auto}
-html[lang="ar"] body{line-height:1.85}
+html[lang="ar"] body{line-height:1.8}
 h1,h2,h3,p,ul,ol{margin:0}
 p,.paths span{text-wrap:pretty}
 ul,ol{padding:0;list-style:none}
 button,input{font:inherit;color:inherit}
-input{font-family:"Alexandria field",var(--font)}
 button{cursor:pointer}
-a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.28em}
-:focus-visible{outline:3px solid var(--link);outline-offset:2px}
-.w{width:min(1120px,100% - 2*var(--gap));margin-inline:auto}
+a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:.26em}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.w{width:min(1180px,100% - 2*var(--gap));margin-inline:auto}
 
-.band{background:var(--band);color:#fff}
-.band :focus-visible{outline-color:var(--amber)}
-.band .w{display:flex;align-items:center;gap:8px 24px;min-height:76px}
-.band img{display:block;width:44px;height:44px}
-.nm{flex:1;min-width:0;line-height:1.4}
-.nm a{display:block;width:fit-content;color:#fff;font-size:1.125rem;font-weight:600;text-decoration:none}
-.nm span{display:block;font-size:.8125rem;color:var(--band-soft)}
-.lnk{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--band-soft);font-size:.9375rem;text-decoration:none;white-space:nowrap}
-.lnk:hover{color:#fff}
-.lang{min-height:40px;padding:4px 14px;border:1px solid var(--band-line);border-radius:6px;background:none;color:#fff;font-size:.9375rem;white-space:nowrap}
-.lang:hover{border-color:var(--amber)}
+.band{border-bottom:1px solid var(--line)}
+.band .w{display:flex;align-items:center;gap:0 26px;min-height:62px}
+.nm{flex:1;min-width:0}
+.nm a{font-weight:600;font-size:1.5rem;line-height:1.3;text-decoration:none}
+.lnk,.lang{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;font-size:1rem;text-decoration:none;white-space:nowrap}
+.lnk:hover,.lang:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.26em}
 
-.open{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px 72px;align-items:end;padding-block:60px 28px}
-h1{font-size:clamp(2.125rem,1.3rem + 2.8vw,3.5rem);line-height:1.15;font-weight:600;letter-spacing:-.02em;text-wrap:balance;overflow-wrap:break-word;min-width:0}
-html[lang="ar"] h1{letter-spacing:0;line-height:1.4}
-.open p{color:var(--soft);font-size:1.0625rem}
-.path-h{padding-block:44px 24px}
-.path-h h1{margin-top:12px;font-size:clamp(1.875rem,1.3rem + 1.9vw,2.75rem)}
-.path-h p+h1+p,.path-h h1+p{margin-top:12px;max-width:40em;color:var(--soft);font-size:1.0625rem}
-.path-h a{font-size:.9375rem}
-.find{display:flex;align-items:center;gap:12px;height:54px;padding-inline:18px;border:1px solid var(--edge);border-radius:8px;background:var(--field)}
-.find:focus-within{border-color:var(--link);outline:1px solid var(--link)}
+h1,h2,h3{font-weight:600;text-wrap:balance}
+.open{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 32px;padding-block:40px 22px}
+h1{font-size:clamp(2rem,1.45rem + 2.1vw,3rem);line-height:1.12;letter-spacing:-.02em;overflow-wrap:break-word;min-width:0}
+html[lang="ar"] h1{line-height:1.4;letter-spacing:0}
+.open p{color:var(--soft)}
+.path-h{padding-block:26px 22px}
+.path-h h1{margin-top:2px}
+.path-h h1+p{margin-top:8px;max-width:44em;color:var(--soft)}
+.path-h>p:first-child a{display:inline-flex;align-items:center;min-height:36px}
+.find{display:flex;align-items:center;gap:12px;height:54px;padding-inline:16px;border:1px solid var(--edge);background:var(--bg)}
+.find:focus-within{outline:2px solid var(--accent);outline-offset:1px}
 .find svg{flex:none;color:var(--soft)}
-.find input{flex:1;min-width:0;height:100%;border:0;background:none;font-size:1.0625rem}
+.find input{flex:1;min-width:0;height:100%;padding:0;border:0;background:none}
 .find input:focus{outline:none}
 .find input::placeholder{color:var(--soft);opacity:1}
 
-.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:48px;padding-block:28px 72px}
-.paths a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-content:start;padding:20px 0 26px;border-top:1px solid var(--edge);color:var(--ink);text-decoration:none}
-.paths b{font-size:1.1875rem;font-weight:600;line-height:1.45}
-.paths a:hover b{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.28em}
-.paths small{font-size:.9375rem;color:var(--soft)}
-.paths span{grid-column:1/-1;color:var(--soft);font-size:.9375rem}
+.paths{margin-block:26px 72px;border-top:1px solid var(--ink)}
+.paths a{display:grid;grid-template-columns:minmax(0,17rem) minmax(0,1fr) 3rem;gap:2px 28px;align-items:baseline;padding-block:11px;border-bottom:1px solid var(--line);text-decoration:none}
+.paths b{font-weight:600;font-size:1.1875rem}
+.paths a:hover b{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.26em}
+.paths span{color:var(--soft)}
+.paths small{justify-self:end;font-size:1.0625rem;color:var(--soft)}
 
-h2{font-size:1.375rem;line-height:1.45;font-weight:600}
-.sec{padding-top:36px}
+h2{font-size:1.625rem;line-height:1.3}
+.sec{padding-top:40px}
 .sec>p{margin-top:4px;color:var(--soft)}
-.first{counter-reset:n;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px;margin-top:20px}
-.first li{counter-increment:n;display:grid;grid-template-columns:2.25rem minmax(0,1fr);padding:16px 0 18px;border-top:1px solid var(--edge)}
-.first li::before{content:counter(n);font-size:1.25rem;font-weight:600;line-height:1.4;color:var(--link)}
+.first{counter-reset:n;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(32px,5vw,64px);margin-top:18px}
+.first li{counter-increment:n;display:grid;grid-template-columns:2.5rem minmax(0,1fr);padding-block:14px 16px;border-top:1px solid var(--line)}
+.first li::before{content:counter(n);font-weight:600;font-size:1.3125rem;line-height:1.25;color:var(--accent)}
+html[lang="ar"] .first li::before{line-height:1.45}
 .first b,.name{font-weight:600;overflow-wrap:anywhere}
-.first a{color:var(--ink);text-decoration:none}
-.first a:hover b,.list a:hover .name{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.28em}
-.first p{color:var(--soft);font-size:.9375rem}
+.first a{text-decoration:none}
+.first a:hover b,.list a:hover .name{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.26em}
+.first p{color:var(--soft)}
 .first .go{display:flex;flex-wrap:wrap;gap:2px 20px;margin-top:6px}
-.first .go a{color:var(--link);font-size:.9375rem;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.28em}
-.all{display:block;width:100%;min-height:54px;margin:36px 0 64px;border:1px solid var(--band);border-radius:8px;background:none;color:var(--band);font-weight:600}
-.all:hover{background:var(--band);color:#fff}
+.first .go a{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.26em}
+.all{display:block;width:100%;min-height:52px;margin:40px 0 72px;border:1px solid var(--edge);background:none;font-weight:600}
+.all:hover{border-color:var(--ink);background:var(--fill)}
 
-.tabs{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:12px}
+.tabs{display:flex;flex-wrap:wrap;gap:0 26px;margin-top:14px;border-bottom:1px solid var(--line)}
 .tabs+.tabs{margin-top:0}
-.tabs button{display:inline-flex;align-items:baseline;gap:8px;min-height:44px;padding:9px 0 6px;border:0;border-bottom:2px solid transparent;background:none;color:var(--soft);font-size:.9375rem;white-space:nowrap}
-.tabs button:hover{color:var(--ink)}
-.tabs button[aria-pressed="true"]{border-color:var(--link);color:var(--ink);font-weight:600}
-.tabs small{font-size:.8125rem;font-weight:400;color:var(--soft)}
-.grp{padding-top:36px}
-.grp h3{display:flex;justify-content:space-between;gap:16px;padding-bottom:10px;border-bottom:1px solid var(--edge);font-size:1.0625rem;font-weight:600}
-.grp h3 small{font-weight:400;font-size:.875rem;color:var(--soft)}
-.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px}
+.tabs button{display:inline-flex;align-items:baseline;gap:7px;min-height:46px;margin-bottom:-1px;padding:10px 0 7px;border:0;border-bottom:3px solid transparent;background:none;white-space:nowrap}
+.tabs button:hover{border-color:var(--line)}
+.tabs button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.tabs small{font-size:.9375rem;font-weight:400;color:var(--soft)}
+.tabs button[aria-pressed="true"] small{color:inherit}
+.grp{padding-top:38px}
+.grp h3{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-bottom:8px;border-bottom:1px solid var(--ink);font-size:1.3125rem;line-height:1.35}
+.grp h3 small{font-weight:400;font-size:1.0625rem;color:var(--soft)}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(32px,5vw,64px)}
 .list li{border-bottom:1px solid var(--line)}
-.list a{display:block;height:100%;padding:16px 0 18px;color:var(--ink);text-decoration:none}
+.list a{display:block;height:100%;padding-block:14px 16px;text-decoration:none}
 .list .name{display:block;width:fit-content}
-.list p{color:var(--soft);font-size:.9375rem}
-.list small{display:flex;flex-wrap:wrap;gap:0 16px;margin-top:4px;font-size:.8125rem;color:var(--soft)}
+.list p{color:var(--soft)}
+.list small{display:flex;flex-wrap:wrap;gap:0 16px;margin-top:4px;font-size:.9375rem;color:var(--soft)}
 .list .stop{color:var(--stop)}
 .list bdi{white-space:nowrap}
 .none{padding:40px 0 80px;color:var(--soft)}
 #out{padding-bottom:64px}
 #out:empty{padding:0}
 
-.foot{background:#f4e9d5;border-top:1px solid var(--line);font-size:.9375rem;color:var(--soft)}
-.foot .w{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;padding-block:28px 36px}
+.foot{border-top:1px solid var(--line);font-size:1rem;color:var(--soft)}
+.foot .w{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;padding-block:26px 36px}
 .foot div div{display:flex;flex-wrap:wrap;gap:4px 24px}
 
-@media(max-width:960px){
-  .open{grid-template-columns:minmax(0,1fr);padding-block:44px 24px}
-  .paths{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
+@media(max-width:860px){
+  .paths a{grid-template-columns:minmax(0,1fr) auto;padding-block:12px 13px}
+  .paths span{grid-area:2/1/3/3}
+  .paths small{grid-area:1/2}
 }
 @media(max-width:700px){
-  .band .w{gap:8px 16px;min-height:68px}
-  .nm span{display:none}
-  .paths,.first,.list{grid-template-columns:minmax(0,1fr)}
-  .paths a{padding:16px 0 18px}
+  .band .w{gap:0 18px;min-height:58px}
+  .nm a{font-size:1.375rem}
+  .open{padding-block:26px 16px}
+  .paths{margin-top:20px}
+  .first,.list{grid-template-columns:minmax(0,1fr)}
+}
+@media print{
+  .band .lnk,.lang,.find,.all,.tabs{display:none}
+  .paths a,.first li,.list li{break-inside:avoid}
 }
 </style>
 <link rel="stylesheet" href="about/guide.css">
 </head>
 <body>
 <header class="band"><div class="w">
-  <img src="about/mark.svg" width="44" height="44" alt="">
-  <p class="nm"><a href="#" id="nm">Zad</a><span id="tg">Security tools and places to learn, checked every week</span></p>
-  <a class="lnk sq-l" href="about/"><span data-l="ar" lang="ar">زاد والكتاب</span><span data-l="en" lang="en">About</span></a>
+  <p class="nm"><a href="#" id="nm">Zad</a></p>
+  <a class="lnk sq-l" href="about/"><span data-l="ar" lang="ar">كيف يعمل</span><span data-l="en" lang="en">How it works</span></a>
   <button type="button" class="lnk sq-l" data-tour><span data-l="ar" lang="ar">جولة</span><span data-l="en" lang="en">Tour</span></button>
   <button type="button" class="lang" id="lang" lang="ar">العربية</button>
 </div></header>
@@ -154,7 +154,7 @@ h2{font-size:1.375rem;line-height:1.45;font-weight:600}
 <footer class="foot"><div class="w">
   <p id="f1">Every repository is looked up on GitHub and every site is opened before this page is published.</p>
   <div><div>
-    <a class="sq-l" href="about/"><span data-l="ar" lang="ar">زاد والكتاب</span><span data-l="en" lang="en">About</span></a>
+    <a class="sq-l" href="about/"><span data-l="ar" lang="ar">كيف يعمل</span><span data-l="en" lang="en">How it works</span></a>
     <a href="https://github.com/SiteQ8/Zad">GitHub</a>
   </div></div>
 </div></footer>
@@ -168,7 +168,7 @@ const of=(n,few,many,one)=>n.toLocaleString("en")+" "+(n%100>2&&n%100<11?few:n%1
 const T={
  en:{nm:"Zad",tg:"Security tools and places to learn, checked every week",btn:"العربية",
   ask:"What do you want to do?",
-  askP:"Pick a path and get a short list in order, with the rest of its tools below. Here are {t} and {s}, and the ones that have stopped say so.",
+  askP:"Pick a path and start with its short list, or search.",
   essT:"Start with these",essD:"Take them in order.",
   pathT:"The order to work in",pathD:"The hardest part of starting is knowing what to do second, so work down this list.",
   restT:"The whole path",showAll:"Show the whole path, {n} entries",
@@ -185,7 +185,7 @@ const T={
   star:n=>n.toLocaleString("en")+" stars",tools:n=>n+" tools",sites:n=>n+" sites",entries:n=>n},
  ar:{nm:"زاد",tg:"أدوات الأمن ومواقع تعلمه، وروابطها تفحص كل أسبوع",btn:"English",
   ask:"ماذا تريد أن تفعل؟",
-  askP:"اختر مسارا تظهر لك قائمة قصيرة مرتبة، وتحتها بقية أدواته، وهنا {t} و{s}، وما توقف منها مكتوب عليه أنه توقف.",
+  askP:"اختر مسارا وابدأ بقائمته القصيرة، أو ابحث.",
   essT:"ابدأ بهذه",essD:"خذها بالترتيب.",
   pathT:"بأي ترتيب تتعلم",pathD:"أصعب ما في البداية أن تعرف الخطوة الثانية، فسر على هذه القائمة من أولها.",
   restT:"المسار كاملا",showAll:"اعرض المسار كاملا، وفيه {n}",
@@ -232,13 +232,13 @@ function readHash(){
 function paint(){
   const s=t(),v=view();
   document.title=s.nm+" | "+s.tg;
-  el("nm").textContent=s.nm;el("tg").textContent=s.tg;
+  el("nm").textContent=s.nm;
   el("lang").textContent=s.btn;el("lang").lang=L()?"en":"ar";
   el("f1").textContent=s.f1.replace("{d}",day(D.generated));
   el("q").placeholder=s.q;el("q").setAttribute("aria-label",s.q);
   const r=D.roles.find(x=>x.id===role);
   el("head").innerHTML=v==="home"
-    ?'<div class="open"><h1>'+s.ask+'</h1><p>'+s.askP.replace("{t}",s.tools(D.stats.tools)).replace("{s}",s.sites(D.stats.sites))+'</p></div>'
+    ?'<div class="open"><h1>'+s.ask+'</h1><p>'+s.askP+'</p></div>'
     :'<div class="path-h"><p><a href="#">'+s.change+'</a></p><h1>'+(v==="search"?s.searchT:(L()?r.ar:r.en))+'</h1>'+
       (v==="path"?'<p>'+(L()?r.arD:r.enD)+'</p>':"")+'</div>';
   el("body").innerHTML=v==="home"?paths():v==="path"?advice():"";
@@ -247,7 +247,7 @@ function paint(){
 
 function paths(){
   return '<nav class="paths" id="paths">'+D.roles.map(r=>'<a href="#r/'+r.id+'"><b>'+(L()?r.ar:r.en)+
-    '</b><small>'+D.stats.per_role[r.id]+'</small><span>'+(L()?r.arD:r.enD)+'</span></a>').join("")+'</nav>';
+    '</b><span>'+(L()?r.arD:r.enD)+'</span><small>'+D.stats.per_role[r.id]+'</small></a>').join("")+'</nav>';
 }
 
 function advice(){
@@ -305,6 +305,8 @@ function site(x){
 }
 
 readHash();paint();
+// a link may ask for Arabic: ?lang=ar
+if(/[?&]lang=ar\b/.test(location.search))el("lang").click();
 </script>
 <!-- guide -->
 <dialog class="sq sq-notice" id="sq-notice" aria-labelledby="sq-nh" aria-describedby="sq-np">
